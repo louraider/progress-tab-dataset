@@ -248,7 +248,7 @@
     "source": {
       "name": "NCD Risk Factor Collaboration (NCD-RisC) / WHO Global Health Observatory",
       "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/prevalence-of-obesity-among-adults-bmi-=-30-(age-standardized-estimate)-(-)",
-      "license": "CC BY-NC-SA 3.0 IGO (World Health Organization)",
+      "license": "CC BY 4.0 with WHO additional terms (World Health Organization)",
       "accessed": "2026-12-17"
     },
     "page": "https://progresstab.app/facts/adult-obesity",
@@ -3984,7 +3984,7 @@
       "from": 2010,
       "to": 2025
     },
-    "change": "+3% since 2010; −24% from the 2017 peak",
+    "change": "+2% since 2010; −25% from the 2017 peak",
     "direction_better": "lower",
     "why": "Sales of new petrol, diesel and conventional (non-plug-in) hybrid cars peaked in 2017 at 84.5 million, then fell and have not come back: electric cars are taking a growing part of the market. In 2025, 63.6 million such cars were sold. But that is still slightly more than in 2010 (62.1 million), and each of them will be on the road for many years.",
     "chart": [
@@ -17418,19 +17418,19 @@
       },
       {
         "year": 2010,
-        "value": 1.7
+        "value": 1.8
       },
       {
         "year": 2015,
-        "value": 4.6
+        "value": 4.5
       },
       {
         "year": 2018,
-        "value": 7.4
+        "value": 7
       },
       {
         "year": 2020,
-        "value": 9.3
+        "value": 9.2
       },
       {
         "year": 2023,
@@ -17449,7 +17449,7 @@
       "name": "Our World in Data",
       "url": "https://ourworldindata.org/renewable-energy",
       "license": "CC-BY 4.0 (Our World in Data)",
-      "accessed": "2026-12-17"
+      "accessed": "2026-12-18"
     },
     "page": "https://progresstab.app/facts/renewable-electricity-share",
     "interest": "energy",
