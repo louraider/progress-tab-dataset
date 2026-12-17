@@ -200,48 +200,56 @@
     "slug": "adult-obesity",
     "question": "Is adult obesity rising?",
     "indicator": "Adult obesity worldwide",
-    "value": "16.4%",
-    "value_num": 16.4,
+    "value": "16.2%",
+    "value_num": 16.2,
     "unit": "percent",
     "as_of": 2024,
     "period": {
       "from": 1990,
       "to": 2024
     },
-    "change": "+168% since 1990",
+    "change": "+142% since 1990",
     "direction_better": "lower",
-    "why": "Adult obesity has been climbing for over three decades with no sign of slowing: age-standardised prevalence among adults 18+ rose from 6.1% in 1990 to 16.4% in 2024 — roughly one adult in six. But for the first time, this is tracked through consistent global monitoring (222 million children, adolescents, and adults measured across 200 countries) and matched by genuinely effective medical treatments that didn’t exist a decade ago.",
+    "why": "Adult obesity has been climbing for over three decades with no sign of slowing: age-standardised prevalence among adults 18+ rose from 6.7% in 1990 to 16.2% in 2024, roughly one adult in six. For the first time it is tracked through consistent global monitoring (222 million children, adolescents, and adults measured across 200 countries), and there are effective medical treatments that didn’t exist a decade ago.",
     "chart": [
       {
         "year": 1990,
-        "value": 6.1
+        "value": 6.7
       },
       {
         "year": 2000,
-        "value": 8.4
+        "value": 8.7
       },
       {
         "year": 2010,
-        "value": 11.3
+        "value": 11.5
       },
       {
         "year": 2016,
-        "value": 13.4
+        "value": 13.3
+      },
+      {
+        "year": 2020,
+        "value": 14.6
       },
       {
         "year": 2022,
-        "value": 15.6
+        "value": 15.4
+      },
+      {
+        "year": 2023,
+        "value": 15.8
       },
       {
         "year": 2024,
-        "value": 16.4
+        "value": 16.2
       }
     ],
     "source": {
       "name": "NCD Risk Factor Collaboration (NCD-RisC) / WHO Global Health Observatory",
       "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/prevalence-of-obesity-among-adults-bmi-=-30-(age-standardized-estimate)-(-)",
       "license": "CC BY-NC-SA 3.0 IGO (World Health Organization)",
-      "accessed": "2026-07-25"
+      "accessed": "2026-12-17"
     },
     "page": "https://progresstab.app/facts/adult-obesity",
     "interest": "food",
@@ -326,7 +334,7 @@
     },
     "change": "from 139 thousand to 423 thousand (2016–2024)",
     "direction_better": "higher",
-    "why": "In eight years the number of scholarly works about AI — journal articles, conference papers, preprints — tripled, from 139 thousand in 2016 to 423 thousand in 2024. Universities and companies around the world contribute. Even so, the figure is incomplete: the database covers only works with an English-language title or abstract.",
+    "why": "In eight years the number of scholarly works about AI (journal articles, conference papers, preprints) tripled, from 139 thousand in 2016 to 423 thousand in 2024. The figure is incomplete: the database covers only works with an English-language title or abstract.",
     "chart": [
       {
         "year": 2016,
@@ -590,7 +598,7 @@
     },
     "change": "from 60.9% to 83.2% (1950–2024)",
     "direction_better": "higher",
-    "why": "Airlines have learned to fill their planes: paying passengers took 60.9% of seats in 1950, only 54.1% in 1971, and 83.2% in 2024 — more than in any year on record. A fuller plane burns less fuel per passenger. The figure is fragile, though: in 2020, when the pandemic stopped travel, it fell to 65%.",
+    "why": "Airlines have learned to fill their planes: paying passengers took 60.9% of seats in 1950, only 54.1% in 1971, and 83.2% in 2024 (more than in any year on record). A fuller plane burns less fuel per passenger. The figure is fragile, though: in 2020, when the pandemic stopped travel, it fell to 65%.",
     "chart": [
       {
         "year": 1950,
@@ -654,7 +662,7 @@
     },
     "change": "−3% since 2000",
     "direction_better": "lower",
-    "why": "This counts everything — beer, wine and spirits, legal and illicit — converted into pure alcohol. From 2000 to 2012 consumption rose from 5.1 to 5.9 litres, then began to fall: 5.4 litres in 2019. The latest estimate, 4.9 litres, is for 2020 — the first year of the pandemic — so whether that level holds will show in the next data.",
+    "why": "This counts everything (beer, wine and spirits, legal and illicit) converted into pure alcohol. From 2000 to 2012 consumption rose from 5.1 to 5.9 litres, then began to fall: 5.4 litres in 2019. The latest estimate, 4.9 litres, is for 2020, the first year of the pandemic, so whether that level holds will show in the next data.",
     "chart": [
       {
         "year": 2000,
@@ -1042,7 +1050,7 @@
     },
     "change": "+27 pts since 2000",
     "direction_better": "higher",
-    "why": "Sustained WASH programs and SDG monitoring expanded household toilets and sewerage, lifting coverage from 54.8% in 2000 to about four in five people. Yet roughly 1.5 billion still lack even a basic toilet, and much of what counts as «basic» is still not safely managed.",
+    "why": "Sustained WASH programs, tracked under the SDGs, built household toilets and sewerage: coverage rose from 54.8% in 2000 to about four in five people. Roughly 1.5 billion still lack even a basic toilet, and much of what counts as “basic” is not safely managed.",
     "chart": [
       {
         "year": 2000,
@@ -1094,7 +1102,7 @@
     },
     "change": "−99% since 1991",
     "direction_better": "lower",
-    "why": "As production grew — first for phones and laptops, then for electric cars — lithium-ion cells became more than 100 times cheaper: from $9,210 per kilowatt-hour of capacity in 1991 to $78 in 2024 (in 2024 dollars, i.e. adjusted for inflation). In the last year alone the price fell from $111 to $78. This is the price of the cells alone, though: a finished battery with its casing, cooling and electronics costs more.",
+    "why": "As production grew (first for phones and laptops, then for electric cars), lithium-ion cells became more than 100 times cheaper: from $9,210 per kilowatt-hour of capacity in 1991 to $78 in 2024 (in 2024 dollars, i.e. adjusted for inflation). In the last year alone the price fell from $111 to $78. This is the price of the cells alone, though: a finished battery with its casing, cooling and electronics costs more.",
     "chart": [
       {
         "year": 1991,
@@ -1134,7 +1142,7 @@
       }
     ],
     "source": {
-      "name": "Rupert Way, based on Ziegler and Trancik, BloombergNEF and Avicenne Energy — via Our World in Data",
+      "name": "Rupert Way, based on Ziegler and Trancik, BloombergNEF and Avicenne Energy (via Our World in Data)",
       "url": "https://ourworldindata.org/grapher/price-of-lithium-ion-battery-cells?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: Rupert Way (2026) based on Ziegler and Trancik (2021), BloombergNEF, and Avicenne Energy – with minor processing by Our World in Data",
       "accessed": "2026-10-29"
@@ -1578,7 +1586,7 @@
     },
     "change": "−59% since 1981; −83% from the 1993 peak",
     "direction_better": "lower",
-    "why": "Since the 1993 peak, domestic burglaries in England and Wales have fallen sixfold, from 2.4 million to 398,000 in 2025. British criminologists who studied the survey for 1992–2012 concluded there is strong evidence that better home security caused the decline, with sturdy locks combined with security lighting working best. The flip side: homes without such protection now face a disproportionately higher risk.",
+    "why": "Since the 1993 peak, domestic burglaries in England and Wales have fallen sixfold, from 2.4 million to 398,000 in 2025. British criminologists who studied the survey for 1992–2012 concluded there is strong evidence that better home security caused the decline, with sturdy locks combined with security lighting working best. Homes without such protection now face a disproportionately higher risk.",
     "chart": [
       {
         "year": 1981,
@@ -1698,7 +1706,7 @@
     },
     "change": "from 7.1% to 40.2% (2013–2025)",
     "direction_better": "higher",
-    "why": "Spain shows what the EU’s 2012 cage rule did not change. It banned barren battery cages but still allows larger ‘enriched’ ones, and in Spain those remained the norm: in 2013–2016 only about 7 in 100 laying hens lived without cages. Since then the share has risen almost every year, reaching 40.2% in 2025. Still, most Spanish hens are kept in cages.",
+    "why": "The EU’s 2012 cage rule banned barren battery cages but still allows larger ‘enriched’ ones, and in Spain those remained the norm: in 2013–2016 only about 7 in 100 laying hens lived without cages. Since then the share has risen almost every year, reaching 40.2% in 2025. Still, most Spanish hens are kept in cages.",
     "chart": [
       {
         "year": 2013,
@@ -1822,7 +1830,7 @@
     },
     "change": "−48% since 1979; −60% from the 1991 peak",
     "direction_better": "lower",
-    "why": "The US is an interesting contrast to Britain: it never made electronic immobilisers mandatory, but carmakers fitted them anyway — by about 2006 half of US cars had one, according to a UK Home Office study. Thefts fell threefold between 1991 and 2019, from 659 to 221 per 100,000. Then came a reversal: by 2023 the rate had risen by almost half, to 321. One known cause was Hyundai and Kia models with a mechanical key and no immobiliser, whose weakness spread through TikTok videos in 2022; after software fixes and new immobilisers, the rate fell to 259 in 2024.",
+    "why": "Unlike Britain, the US never made electronic immobilisers mandatory, but carmakers fitted them anyway; by about 2006 half of US cars had one, according to a UK Home Office study. Thefts fell threefold between 1991 and 2019, from 659 to 221 per 100,000. Then came a reversal: by 2023 the rate had risen by almost half, to 321. One known cause was Hyundai and Kia models with a mechanical key and no immobiliser, whose weakness spread through TikTok videos in 2022; after software fixes and new immobilisers, the rate fell to 259 in 2024.",
     "chart": [
       {
         "year": 1979,
@@ -2282,7 +2290,7 @@
     },
     "change": "from 9.6% to 13.5% (2000–2019)",
     "direction_better": "lower",
-    "why": "This is money people pay out of their own pockets: for medicines, doctor visits and hospital care. When it takes more than a tenth of the budget, a family often has to cut back on food or schooling. Health services reached more people over these years, but in many countries patients still pay for much of it themselves: the share of people with such costs did not fall but rose, from 9.6% in 2000 to 13.5% in 2019. That is more than a billion people, and the series so far ends in 2019.",
+    "why": "This is money people pay out of their own pockets: for medicines, doctor visits and hospital care. When it takes more than a tenth of the budget, a family often has to cut back on food or schooling. Health services reached more people over these years, but in many countries patients still pay for much of it themselves. The share of people with such costs rose, from 9.6% in 2000 to 13.5% in 2019. That is more than a billion people, and the series so far ends in 2019.",
     "chart": [
       {
         "year": 2000,
@@ -2446,7 +2454,7 @@
   {
     "id": "cervical-cancer-mexico",
     "slug": "mexico-cervical-cancer-death-rate",
-    "question": "What was Mexico’s cervical cancer death rate in 2022 — per 100,000 women (age-adjusted)?",
+    "question": "What was Mexico’s cervical cancer death rate in 2022, per 100,000 women (age-adjusted)?",
     "indicator": "Cervical cancer death rate among women (Mexico, per 100,000 women, age-standardised)",
     "value": "5.8 per 100,000",
     "value_num": 5.8,
@@ -2458,7 +2466,7 @@
     },
     "change": "−56% since 1980",
     "direction_better": "lower",
-    "why": "In the late 1980s cervical cancer was the leading cause of cancer death among women in Mexico: 18 per 100,000 in 1989. This cancer develops over years, so it can be found and treated while it is still a change in the cells. From the 1990s the country expanded free screening — the Pap smear and later the test for human papillomavirus (HPV) — and by 2022 the death rate had fallen to 5.8, though since 2016 (6.6) it has dropped by less than one point. HPV vaccination of girls, which Mexico introduced in the 2010s, will show up in death rates only many years from now.",
+    "why": "In the late 1980s cervical cancer was the leading cause of cancer death among women in Mexico: 18 per 100,000 in 1989. This cancer develops over years, so it can be found and treated while it is still a change in the cells. From the 1990s the country expanded free screening, first the Pap smear and later the test for human papillomavirus (HPV), and by 2022 the death rate had fallen to 5.8, though since 2016 (6.6) it has dropped by less than one point. HPV vaccination of girls, which Mexico introduced in the 2010s, will show up in death rates only many years from now.",
     "chart": [
       {
         "year": 1980,
@@ -2778,7 +2786,7 @@
     },
     "change": "−8.2 pts since 2000",
     "direction_better": "lower",
-    "why": "Free compulsory schooling, social-protection and cash-transfer schemes, and ratified ILO conventions backed by labour inspection cut the share of children in child labour from 16.0% in 2000 to 7.8%. Yet about 138 million children are still working, and progress slowed enough that the world missed its 2025 target to end it.",
+    "why": "Free compulsory schooling, social-protection and cash-transfer schemes, and ratified ILO conventions backed by labour inspection cut the share of children in child labour from 16.0% in 2000 to 7.8%. About 138 million children are still working, and progress slowed so much that the world missed its 2025 target to end child labour.",
     "chart": [
       {
         "year": 2000,
@@ -2834,7 +2842,7 @@
     },
     "change": "from 52.0% to 25.6% (2000–2022)",
     "direction_better": "lower",
-    "why": "In 2000 more than half of women aged 20–24 in South Asia had been married before they turned 18. By 2022 the share had fallen to 25.6% — about one in four. According to UNICEF, this region has contributed most to the global decline in child marriage: girls stay in school longer, and in Bangladesh and other countries they receive stipends for secondary school. But ending child marriage by 2030, as the Sustainable Development Goals promise, would take a much faster decline.",
+    "why": "In 2000 more than half of women aged 20–24 in South Asia had been married before they turned 18. By 2022 the share had fallen to 25.6%, about one in four. According to UNICEF, this region has contributed most to the global decline in child marriage: girls stay in school longer, and in Bangladesh and other countries they receive stipends for secondary school. But ending child marriage by 2030, as the Sustainable Development Goals promise, would take a much faster decline.",
     "chart": [
       {
         "year": 2000,
@@ -2870,7 +2878,7 @@
     },
     "change": "−58% since 1990",
     "direction_better": "lower",
-    "why": "Better care for newborns and mothers, vaccination and treatment of childhood infections more than halved under-5 mortality: from 19.2 per 1,000 in 1990 to 7.9 in 2024. The path wasn’t smooth — the rate rose in the mid-1990s and again in 2022 — and it is still about twice the EU average (3.9).",
+    "why": "Better care for newborns and mothers, vaccination and treatment of childhood infections more than halved under-5 mortality: from 19.2 per 1,000 in 1990 to 7.9 in 2024. The path wasn’t smooth (the rate rose in the mid-1990s and again in 2022), and it is still about twice the EU average (3.9).",
     "chart": [
       {
         "year": 1990,
@@ -2938,35 +2946,43 @@
     },
     "change": "−60% since 1990",
     "direction_better": "lower",
-    "why": "Most of these deaths came from infections and birth complications now prevented by vaccines, antibiotics, and clean water — though the pace of reduction has slowed since 2015, from 3.9% to 1.5% a year.",
+    "why": "Most of these deaths came from infections and birth complications now prevented by vaccines, antibiotics, and clean water, though the pace of reduction has slowed since 2015, from 3.9% to 1.5% a year.",
     "chart": [
       {
         "year": 1960,
-        "value": 182
+        "value": 202
       },
       {
         "year": 1970,
-        "value": 143
+        "value": 142
       },
       {
         "year": 1980,
-        "value": 115
+        "value": 119
       },
       {
         "year": 1990,
-        "value": 93
+        "value": 94
       },
       {
         "year": 2000,
-        "value": 76
+        "value": 77
       },
       {
         "year": 2010,
-        "value": 52
+        "value": 51
+      },
+      {
+        "year": 2020,
+        "value": 39
       },
       {
         "year": 2022,
-        "value": 37
+        "value": 40
+      },
+      {
+        "year": 2023,
+        "value": 38
       },
       {
         "year": 2024,
@@ -2977,7 +2993,7 @@
       "name": "UN IGME (UNICEF/WHO/World Bank Group/UN DESA)",
       "url": "https://data.unicef.org/resources/levels-and-trends-in-child-mortality-2025/",
       "license": "UN IGME/UNICEF data: free to use with attribution (UNICEF, WHO, World Bank Group, UN DESA Population Division)",
-      "accessed": "2026-07-06"
+      "accessed": "2026-12-17"
     },
     "page": "https://progresstab.app/facts/child-mortality",
     "interest": "children",
@@ -2998,7 +3014,7 @@
     },
     "change": "from 5.7% to 19.8% (1980–2024)",
     "direction_better": "lower",
-    "why": "In 1980, 5.7% of the world’s children and teenagers were overweight; in 2024, 19.8%, or about one in five — more than three times the share. And the rise is not slowing: each point on the chart is higher than the one before. Cheap energy-dense food, sugary drinks and less physical activity have changed how children eat and live. Excess weight in childhood often stays into adulthood, and with it comes a higher risk of diabetes and heart disease.",
+    "why": "In 1980, 5.7% of the world’s children and teenagers were overweight; in 2024, 19.8%, or about one in five (more than three times the share). And the rise is not slowing: each point on the chart is higher than the one before. Cheap energy-dense food, sugary drinks and less physical activity have changed how children eat and live. Excess weight in childhood often stays into adulthood, and with it comes a higher risk of diabetes and heart disease.",
     "chart": [
       {
         "year": 1980,
@@ -3058,7 +3074,7 @@
     },
     "change": "−9.9 pts since 2000",
     "direction_better": "lower",
-    "why": "Better access to food, healthcare, and clean water cut the share of children under 5 with stunting — chronic malnutrition reflected in low height-for-age — from about 33% in 2000 to 23.2% in 2024. But that’s the highest reading in four years: after bottoming out at 22.4% in 2020-2021, the rate has crept back up, and roughly 150 million children worldwide are still affected by it.",
+    "why": "More food, healthcare and clean water cut the share of children under 5 with stunting (too short for their age because of chronic malnutrition) from about 33% in 2000 to 23.2% in 2024. That is the highest reading in four years: after bottoming out at 22.4% in 2020-2021, the rate has crept back up, and roughly 150 million children worldwide are still stunted.",
     "chart": [
       {
         "year": 2000,
@@ -3110,7 +3126,7 @@
     },
     "change": "from 11.8% to 1.1% (1970–2024)",
     "direction_better": "lower",
-    "why": "Cholera can dehydrate the body within hours, yet it is simple to treat: most patients only need to drink oral rehydration solution — water with salt and sugar in exact proportions, which spread around the world from the 1970s. In 1970 almost one in eight reported patients died. Since 2011 the rate has swung between 0.2% and 1.9% from year to year, and in 2024 it was 1.1% — while WHO says it should stay below 1% in treatment centres. And the disease has not gone away: 560,823 cases were reported in 2024, and many more are never reported.",
+    "why": "Cholera can dehydrate the body within hours, yet it is simple to treat: most patients only need to drink oral rehydration solution (water with salt and sugar in exact proportions), which spread around the world from the 1970s. In 1970 almost one in eight reported patients died. Since 2011 the rate has swung between 0.2% and 1.9% from year to year, and in 2024 it was 1.1%, while WHO says it should stay below 1% in treatment centres. And the disease has not gone away: 560,823 cases were reported in 2024, and many more are never reported.",
     "chart": [
       {
         "year": 1970,
@@ -3178,7 +3194,7 @@
     },
     "change": "+28 pts since 2000",
     "direction_better": "higher",
-    "why": "Urbanization, expanding LPG and electricity networks, and SDG7 access and fuel-subsidy programs raised the share with clean cooking fuels from 47.8% in 2000 to 75.4% in 2024. Yet about 2.1 billion people still cook over wood, charcoal, dung, or kerosene, and the resulting indoor air pollution remains a leading environmental health risk.",
+    "why": "Growing cities, expanding LPG and electricity networks, and SDG7 access and fuel-subsidy programs raised the share of people cooking with clean fuels from 47.8% in 2000 to 75.4% in 2024. About 2.1 billion people still cook over wood, charcoal, dung or kerosene, and the smoke indoors is one of the leading environmental health risks.",
     "chart": [
       {
         "year": 2000,
@@ -3490,7 +3506,7 @@
     },
     "change": "6.5 times the 1950 level",
     "direction_better": "lower",
-    "why": "From 1950 to 2024 the world’s CO₂ emissions from coal, oil, gas and cement grew 6.5-fold, from 5.9 to a record 38.6 billion tonnes. They fell only in a few years, most sharply in the pandemic year 2020, from 37.1 to 35.2 billion tonnes, and then rose again. Growth has slowed, though: between 2000 and 2010 emissions grew by almost a third (from 25.5 to 33.3 billion tonnes), between 2010 and 2019 by 11%, and between 2019 and 2024 by 4%. But they are still rising, not falling.",
+    "why": "From 1950 to 2024 the world’s CO₂ emissions from coal, oil, gas and cement grew 6.5-fold, from 5.9 to a record 38.6 billion tonnes. They fell only in a few years, most sharply in the pandemic year 2020, from 37.1 to 35.2 billion tonnes, and then rose again. Growth has slowed, though: between 2000 and 2010 emissions grew by almost a third (from 25.5 to 33.3 billion tonnes), between 2010 and 2019 by 11%, and between 2019 and 2024 by 4%.",
     "chart": [
       {
         "year": 1950,
@@ -3762,7 +3778,7 @@
     },
     "change": "+78% since 1990",
     "direction_better": "lower",
-    "why": "Despite the growth of solar and wind, the world burns more coal than ever: 46,120 TWh in 2025 against 25,926 in 1990. More than half is burned in China (25,622 TWh). There is better news too: growth has slowed, and consumption has risen only about 6% since 2015. But to rein in climate change it has to fall, not just slow down.",
+    "why": "Despite the growth of solar and wind, the world burns more coal than ever: 46,120 TWh in 2025 against 25,926 in 1990. More than half is burned in China (25,622 TWh). Growth has slowed: consumption has risen only about 6% since 2015. But to rein in climate change it has to fall.",
     "chart": [
       {
         "year": 1990,
@@ -4005,6 +4021,10 @@
         "value": 62.4
       },
       {
+        "year": 2024,
+        "value": 65.8
+      },
+      {
         "year": 2025,
         "value": 63.6
       }
@@ -4187,7 +4207,7 @@
     "id": "deforestation-world",
     "slug": "world-deforestation-rate",
     "question": "How many hectares of forest a year are turned into fields, pastures and other land worldwide?",
-    "indicator": "Deforestation — forest converted to other land use (world, million hectares per year; period averages: 1990 = 1990–2000, 2000 = 2000–2010, 2010 = 2010–2015, 2015 = 2015–2020, 2020 = 2020–2025)",
+    "indicator": "Deforestation, forest converted to other land use (world, million hectares per year; period averages: 1990 = 1990–2000, 2000 = 2000–2010, 2010 = 2010–2015, 2015 = 2015–2020, 2020 = 2020–2025)",
     "value": "8.5 million",
     "value_num": 8.5,
     "unit": "million",
@@ -4290,7 +4310,7 @@
     },
     "change": "from 48.3% to 82.9% (2014–2024)",
     "direction_better": "higher",
-    "why": "Bank cards, banking apps and contactless payments raised the share of adults who made or received at least one digital payment in the past year from 48.3% to 81.3% between 2014 and 2021. Since then growth has nearly stalled — 82.9% in 2024 — and about 17% of adults still go without digital payments.",
+    "why": "Bank cards, banking apps and contactless payments raised the share of adults who made or received at least one digital payment in the past year from 48.3% to 81.3% between 2014 and 2021. Since then growth has nearly stalled (82.9% in 2024), and about 17% of adults still go without digital payments.",
     "chart": [
       {
         "year": 2014,
@@ -4402,7 +4422,7 @@
     },
     "change": "−68% since 2000",
     "direction_better": "lower",
-    "why": "In two decades Europe cut its drowning death rate more than threefold, from 5.18 to 1.61 per 100,000, and the decline was steady, without sharp jumps. The rate is now below North America’s in 2000 (2.05) and close to North America’s today (1.50). Yet according to WHO, only 45% of countries in the WHO European Region have a national drowning-prevention strategy (its borders differ from the continent on the chart).",
+    "why": "In two decades Europe cut its drowning death rate more than threefold, from 5.18 to 1.61 per 100,000, and the decline was steady, without sharp jumps. The rate is now below North America’s in 2000 (2.05) and close to North America’s today (1.50). But according to WHO, only 45% of countries in the WHO European Region have a national drowning-prevention strategy (its borders differ from the continent on the chart).",
     "chart": [
       {
         "year": 2000,
@@ -4632,7 +4652,7 @@
     "slug": "world-earthquake-death-rate",
     "question": "Has the world’s death rate from earthquakes changed over the past half-century?",
     "indicator": "Death rate from earthquakes (world, decade average, deaths per 100,000 people per year)",
-    "value": "0.38 per 100,000 a year (2010s average) — no steady trend since the 1950s",
+    "value": "0.38 per 100,000 a year (2010s average), no steady trend since the 1950s",
     "value_num": 0.38,
     "unit": "per_100000",
     "as_of": 2010,
@@ -4642,7 +4662,7 @@
     },
     "change": "no steady trend since the 1950s",
     "direction_better": "lower",
-    "why": "Earthquakes have not become noticeably less deadly: the death rate jumps from decade to decade, 1.07 per 100,000 a year in the 1970s, 0.12 in the 1980s, 0.69 in the 2000s, 0.38 in the 2010s. And earthquakes still cannot be predicted: the US Geological Survey states plainly that neither it nor any other scientists have ever predicted a major one. So the main protection comes not from warnings but from buildings that can withstand the shaking.",
+    "why": "Earthquakes have not become noticeably less deadly: the death rate jumps from decade to decade, 1.07 per 100,000 a year in the 1970s, 0.12 in the 1980s, 0.69 in the 2000s, 0.38 in the 2010s. And earthquakes still cannot be predicted: the US Geological Survey states plainly that neither it nor any other scientists have ever predicted a major one. So the main protection is buildings that can withstand the shaking.",
     "chart": [
       {
         "year": 1950,
@@ -4698,7 +4718,7 @@
     },
     "change": "from 58.2% to 85.1% (1980–2024)",
     "direction_better": "higher",
-    "why": "Literacy among older people rises not because they learn to read in old age, but because generations who went to school move into that age group. In 1980 people aged 65 and over had been born before 1916; in 2024, before 1960. Their childhood fell in decades when public schooling, which Mexico began taking to villages after creating its education ministry in 1921, was spreading across the country. Yet about one older Mexican in seven still cannot read, while 98.9% of young people aged 15–24 can.",
+    "why": "Literacy among older people rises not because they learn to read in old age, but because generations who went to school move into that age group. In 1980 people aged 65 and over had been born before 1916; in 2024, before 1960. Their childhood fell in decades when public schooling, which Mexico began taking to villages after creating its education ministry in 1921, was spreading across the country. About one older Mexican in seven still cannot read, while 98.9% of young people aged 15–24 can.",
     "chart": [
       {
         "year": 1980,
@@ -4822,7 +4842,7 @@
     },
     "change": "+14 pts since 2000",
     "direction_better": "higher",
-    "why": "Electricity at home brings light to study by, cooling for medicine, and a connection to the world — yet as of 2023, 666 million people still lack electricity, concentrated in Sub-Saharan Africa.",
+    "why": "Electricity at home brings light to study by, cooling for medicine and a connection to the world. As of 2023, 666 million people still lacked it, mostly in Sub-Saharan Africa.",
     "chart": [
       {
         "year": 2000,
@@ -4882,7 +4902,7 @@
     },
     "change": "−36% from the 2005 peak",
     "direction_better": "lower",
-    "why": "China uses more energy than any other country, so its efficiency matters to everyone. In the early 2000s its economy became more energy-intensive, from 1.91 kWh per dollar of GDP in 2000 to 2.36 in 2005. Since the government introduced binding targets to cut it, it fell to 1.49 by 2022. But that is still more than, for example, in the United States (1.31).",
+    "why": "China uses more energy than any other country. In the early 2000s its economy became more energy-intensive, from 1.91 kWh per dollar of GDP in 2000 to 2.36 in 2005. Since the government introduced binding targets to cut it, it fell to 1.49 by 2022. But that is still more than, for example, in the United States (1.31).",
     "chart": [
       {
         "year": 1990,
@@ -4926,7 +4946,7 @@
       }
     ],
     "source": {
-      "name": "Energy Institute, EIA, Maddison Project — via Our World in Data",
+      "name": "Energy Institute, EIA, Maddison Project, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/energy-intensity?country=CHN",
       "license": "CC BY 4.0 — Our World in Data; underlying: Energy Institute – Statistical Review of World Energy (2026) and other sources",
       "accessed": "2026-10-29"
@@ -4986,7 +5006,7 @@
       }
     ],
     "source": {
-      "name": "Energy Institute, EIA, Maddison Project — via Our World in Data",
+      "name": "Energy Institute, EIA, Maddison Project, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/energy-intensity?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: Energy Institute – Statistical Review of World Energy (2026) and other sources",
       "accessed": "2026-10-29"
@@ -5050,7 +5070,7 @@
       }
     ],
     "source": {
-      "name": "Energy Institute, EIA — via Our World in Data",
+      "name": "Energy Institute, EIA, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/per-capita-energy-use?country=European%20Union%20(27)",
       "license": "CC BY 4.0 — Our World in Data; underlying: Energy Institute – Statistical Review of World Energy (2026) and other sources",
       "accessed": "2026-10-29"
@@ -5110,7 +5130,7 @@
       }
     ],
     "source": {
-      "name": "Energy Institute, EIA — via Our World in Data",
+      "name": "Energy Institute, EIA, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/per-capita-energy-use?country=USA",
       "license": "CC BY 4.0 — Our World in Data; underlying: Energy Institute – Statistical Review of World Energy (2026) and other sources",
       "accessed": "2026-10-29"
@@ -5194,7 +5214,7 @@
     },
     "change": "from 2% in 2018 to 25% in 2025",
     "direction_better": "higher",
-    "why": "One in four new cars sold worldwide in 2025 was electric — a rapid shift away from oil-powered transport. But the progress is uneven: China is near 55%, Europe 28%, while the US sits at only around 10% — and even that slipped, with US EV sales down 45% year-on-year in Q4 2025 after federal tax credits ended in September.",
+    "why": "One in four new cars sold worldwide in 2025 was electric, but the shift is uneven: China is near 55%, Europe 28%, the US only around 10%. And the US figure slipped: EV sales there fell 45% year-on-year in Q4 2025 after federal tax credits ended in September.",
     "chart": [
       {
         "year": 2018,
@@ -5418,7 +5438,7 @@
     },
     "change": "from 10.2% to 80.9% (1987–2016)",
     "direction_better": "higher",
-    "why": "Breast milk alone — no other food, not even water — protects babies from diarrhoea and infections in their first six months. In 1987 only 10.2% of babies in Sri Lanka were fed this way; in 2016, 80.9%. Public health midwives visit mothers at home, the country restricted the marketing of infant formula, and maternity hospitals help mothers start breastfeeding in the first hours after birth. The latest national survey is from 2016, so there are no newer data.",
+    "why": "Breast milk alone (no other food, not even water) protects babies from diarrhoea and infections in their first six months. In 1987 only 10.2% of babies in Sri Lanka were fed this way; in 2016, 80.9%. Public health midwives visit mothers at home, the country restricted the marketing of infant formula, and maternity hospitals help mothers start breastfeeding in the first hours after birth. The latest national survey is from 2016, so there are no newer data.",
     "chart": [
       {
         "year": 1987,
@@ -5466,7 +5486,7 @@
     },
     "change": "from 6 to 4,478 (2005–2025)",
     "direction_better": "higher",
-    "why": "Most planets found by the transit method were discovered by NASA’s Kepler space telescope (2009–2018): after large batches of confirmations the count rose from 360 in 2013 to 2,689 in 2016. The TESS telescope, launched in 2018, carries on the work, and counting all methods 6,070 exoplanets were known in 2025. But the pace has slowed: 2018–2025 added 1,460 transit planets — fewer than the two years 2014–2016 (1,531).",
+    "why": "Most planets found by the transit method were discovered by NASA’s Kepler space telescope (2009–2018): after large batches of confirmations the count rose from 360 in 2013 to 2,689 in 2016. The TESS telescope, launched in 2018, carries on the work, and counting all methods 6,070 exoplanets were known in 2025. But the pace has slowed: 2018–2025 added 1,460 transit planets, fewer than the two years 2014–2016 (1,531).",
     "chart": [
       {
         "year": 2005,
@@ -5662,7 +5682,7 @@
     },
     "change": "from 78.6% to 3.7% (1990–2025)",
     "direction_better": "lower",
-    "why": "Poverty in Indonesia retreated, came back and retreated again. By 1996 the share of people in extreme poverty had fallen from 78.6% to 68.1%, but the 1997–1998 Asian financial crisis pushed it up to 82.8% within two years. After the crisis, growth did most of the work, and from 2007 a cash-transfer programme for poor families added support: by 2025 extreme poverty was down to 3.7%. Yet at the higher $8.30-a-day poverty line, 64.1% of Indonesians are still poor.",
+    "why": "Poverty in Indonesia retreated, came back and retreated again. By 1996 the share of people in extreme poverty had fallen from 78.6% to 68.1%, but the 1997–1998 Asian financial crisis pushed it up to 82.8% within two years. After the crisis, growth did most of the work, and from 2007 a cash-transfer programme for poor families added support: by 2025 extreme poverty was down to 3.7%. At the higher $8.30-a-day poverty line, 64.1% of Indonesians are still poor.",
     "chart": [
       {
         "year": 1990,
@@ -5726,7 +5746,7 @@
     },
     "change": "−76% since 1990",
     "direction_better": "lower",
-    "why": "Growing economies and wider access to work and social support lifted hundreds of millions out of poverty. Yet about 847 million people still live on less than $3.00 a day (the World Bank's new poverty line as of 2025, replacing $2.15), and since 2019-2020 the pace of decline has clearly slowed, hit by COVID and a worsening trend in Sub-Saharan Africa.",
+    "why": "Growing economies, more paid work and social support lifted hundreds of millions out of poverty. About 847 million people still live on less than $3.00 a day (the World Bank's new poverty line as of 2025, replacing $2.15), and since 2019-2020 the decline has clearly slowed: COVID set it back, and the trend in Sub-Saharan Africa has worsened.",
     "chart": [
       {
         "year": 1990,
@@ -6142,7 +6162,7 @@
     },
     "change": "−92% since 1970",
     "direction_better": "lower",
-    "why": "More reliable engines, collision-warning systems, pilot simulators and a careful investigation of every crash made flying far safer: in 1970 there were 6.46 fatal accidents per million commercial flights, in 2022 there were 0.48 — more than 13 times fewer. But in recent years the rate has stopped improving: in 2015 it was 0.29.",
+    "why": "More reliable engines, collision-warning systems, pilot simulators and a careful investigation of every crash made flying far safer: in 1970 there were 6.46 fatal accidents per million commercial flights, in 2022 there were 0.48, more than 13 times fewer. But in recent years the rate has stopped improving: in 2015 it was 0.29.",
     "chart": [
       {
         "year": 1970,
@@ -6202,7 +6222,7 @@
     },
     "change": "56% in 1990 → 55.1% in 2025",
     "direction_better": "higher",
-    "why": "The rate has recovered from its pandemic-era low (52% in 2020) — but over 35 years, women’s labor force participation has barely moved: 55% today versus 56% in 1990, even as education and economies changed dramatically over the same span.",
+    "why": "The rate has recovered from its pandemic-era low (52% in 2020), but over 35 years, women’s labor force participation has barely moved: 55% today versus 56% in 1990, even as education and economies changed dramatically over the same span.",
     "chart": [
       {
         "year": 1990,
@@ -6370,7 +6390,7 @@
   {
     "id": "fertility-rate-sub-saharan-africa",
     "slug": "sub-saharan-africa-fertility-rate",
-    "question": "What is the average fertility rate in Sub-Saharan Africa today — how many children per woman?",
+    "question": "What is the average fertility rate in Sub-Saharan Africa today: how many children per woman?",
     "indicator": "Total fertility rate (Sub-Saharan Africa, children per woman)",
     "value": "4.26 children per woman",
     "value_num": 4.26,
@@ -6694,7 +6714,7 @@
     },
     "change": "−77% since 2000",
     "direction_better": "lower",
-    "why": "Estonia stands out for the steepness of its decline: between 2006 and 2009 the death rate from fire and burns fell from 12.4 to 5.1 per 100,000, and by 2021 to 2.6. Smoke detectors have been mandatory in residential buildings since 2009, and the Rescue Board credits general prevention work and the growing use of detectors: before they were mandatory, fires took close to 200 lives a year; in 2024 they took 34, the lowest on record. But neighbouring Finland’s rate in 2021 was 0.83 per 100,000, a third of Estonia’s.",
+    "why": "Between 2006 and 2009 Estonia’s death rate from fire and burns fell from 12.4 to 5.1 per 100,000, and by 2021 to 2.6. Smoke detectors have been mandatory in residential buildings since 2009, and the Rescue Board credits general prevention work and the growing use of detectors: before they were mandatory, fires took close to 200 lives a year; in 2024 they took 34, the lowest on record. But neighbouring Finland’s rate in 2021 was 0.83 per 100,000, a third of Estonia’s.",
     "chart": [
       {
         "year": 2000,
@@ -6882,7 +6902,7 @@
     },
     "change": "from 3.4 to 20.1 (2005–2025)",
     "direction_better": "higher",
-    "why": "Fibre and cable networks multiplied fixed connections almost sixfold in twenty years, from 3.4 to 20.1 per 100 people — and one connection usually serves a whole home or office. But the spread is very uneven: in many poorer countries wired internet never took off, and people go online almost only from their phones.",
+    "why": "Fibre and cable networks multiplied fixed connections almost sixfold in twenty years, from 3.4 to 20.1 per 100 people, and one connection usually serves a whole home or office. But the spread is very uneven: in many poorer countries wired internet never took off, and people go online almost only from their phones.",
     "chart": [
       {
         "year": 2005,
@@ -7406,7 +7426,7 @@
       }
     ],
     "source": {
-      "name": "Energy Institute, Smil, EIA — via Our World in Data",
+      "name": "Energy Institute, Smil, EIA, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/fossil-fuels-share-energy?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: Energy Institute – Statistical Review of World Energy (2026); Smil (2017); U.S. Energy Information Administration (2026)",
       "accessed": "2026-10-29"
@@ -7498,7 +7518,7 @@
     },
     "change": "−73% since 1994; −80% from the 1996 peak",
     "direction_better": "lower",
-    "why": "For decades the gas that comes up with oil in the Niger Delta was burned in flares. In 1996 this produced 61.1 million tonnes of CO₂, and in 2022 10.0 million, more than six times less. It is not just that less oil is pumped: output in 2022 was only 28% lower than in 1996 (806 TWh against 1,121). So much less gas is now burned for every unit of oil. But in 2024 flaring went up again, to 12.2 million tonnes.",
+    "why": "For decades the gas that comes up with oil in the Niger Delta was burned in flares. In 1996 this produced 61.1 million tonnes of CO₂, and in 2022 10.0 million, more than six times less. Oil output fell far less: in 2022 it was only 28% lower than in 1996 (806 TWh against 1,121), so much less gas is now burned for every unit of oil. But in 2024 flaring went up again, to 12.2 million tonnes.",
     "chart": [
       {
         "year": 1994,
@@ -7754,7 +7774,7 @@
     },
     "change": "from ~$95 million to $525 (2001–2022)",
     "direction_better": "lower",
-    "why": "In 2001 sequencing one human genome cost about $95 million. Massively parallel sequencing, which arrived in the late 2000s, and automation made it more than 180,000 times cheaper — $525 in 2022. That opened the way to genetic diagnosis of rare diseases and cancer. But the price no longer falls as fast as it did then: in 2022 it even rose slightly (from $454 in 2021).",
+    "why": "In 2001 sequencing one human genome cost about $95 million. Massively parallel sequencing, which arrived in the late 2000s, and automation made it more than 180,000 times cheaper: $525 in 2022. That opened the way to genetic diagnosis of rare diseases and cancer. But the price no longer falls as fast as it did then: in 2022 it even rose slightly (from $454 in 2021).",
     "chart": [
       {
         "year": 2001,
@@ -8030,7 +8050,7 @@
     },
     "change": "from 3 to 215 (2015–2023)",
     "direction_better": "higher",
-    "why": "Gravitational waves — ripples in space-time — were first caught on 14 September 2015 by the two LIGO detectors in the United States: the signal came from two black holes merging. Later the Virgo detector in Italy and KAGRA in Japan joined LIGO, and the detectors are made more sensitive between runs. Confident detections grew from 3 in 2015 to 215 in 2023. But discoveries come in runs: from March 2020 to May 2023 the detectors did not observe, while they were upgraded after a COVID-19 shutdown. Events from 2024–2025 are still being checked: as of February 2026, 173 candidates from the fourth run were awaiting final analysis.",
+    "why": "Gravitational waves (ripples in space-time) were first caught on 14 September 2015 by the two LIGO detectors in the United States: the signal came from two black holes merging. Later the Virgo detector in Italy and KAGRA in Japan joined LIGO, and the detectors are made more sensitive between runs. Confident detections grew from 3 in 2015 to 215 in 2023. But discoveries come in runs: from March 2020 to May 2023 the detectors did not observe, while they were upgraded after a COVID-19 shutdown. Events from 2024–2025 are still being checked: as of February 2026, 173 candidates from the fourth run were awaiting final analysis.",
     "chart": [
       {
         "year": 2015,
@@ -8078,7 +8098,7 @@
     },
     "change": "from ≈3.5M in 1986",
     "direction_better": "lower",
-    "why": "The disease is stopped not by drugs but by filtering drinking water and controlling sources of infection — 2024 saw a small uptick to 15 cases before falling to 10 in 2025: the trend continues downward, but not in a straight line.",
+    "why": "No drug stops this disease; filtering drinking water and controlling sources of infection do. Cases rose slightly to 15 in 2024, then fell to 10 in 2025.",
     "chart": [
       {
         "year": 1986,
@@ -8206,7 +8226,7 @@
     },
     "change": "+6% since 2000",
     "direction_better": "higher",
-    "why": "This WHO measure counts not all the years of life but only those lived free of disease and conditions that limit a person. From 2000 to 2019 it rose from 58.1 to 63.5 years — according to WHO’s analysis, mostly thanks to fewer deaths from infectious diseases. Covid interrupted the rise: 61.9 in 2021, almost the same as in 2012 (62.0). WHO’s series currently ends in 2021, so whether the measure has returned to its earlier level will show in the next estimates.",
+    "why": "This WHO measure counts not all the years of life but only those lived free of disease and conditions that limit a person. From 2000 to 2019 it rose from 58.1 to 63.5 years, mostly thanks to fewer deaths from infectious diseases, according to WHO’s analysis. Covid interrupted the rise: 61.9 in 2021, almost the same as in 2012 (62.0). WHO’s series currently ends in 2021, so whether the measure has returned to its earlier level will show in the next estimates.",
     "chart": [
       {
         "year": 2000,
@@ -8334,7 +8354,7 @@
     },
     "change": "from 8.8% to 44.3% (2008–2023)",
     "direction_better": "higher",
-    "why": "Foreign investment in electronics plants and openness to trade raised high-tech goods — phones, computers, components — from 8.8% to 41.7% of Vietnam’s manufactured exports between 2008 and 2017. Since then the share has barely grown (44.3% in 2023), though it is nearly twice the world average (23%), and much of the value still comes from assembling imported parts.",
+    "why": "Foreign investment in electronics plants and openness to trade raised high-tech goods (phones, computers, components) from 8.8% to 41.7% of Vietnam’s manufactured exports between 2008 and 2017. Since then the share has barely grown (44.3% in 2023), though it is nearly twice the world average (23%), and much of the value still comes from assembling imported parts.",
     "chart": [
       {
         "year": 2008,
@@ -8394,7 +8414,7 @@
     },
     "change": "−63% from 2000s peak",
     "direction_better": "lower",
-    "why": "Antiretroviral therapy scaled across low- and middle-income countries, generic competition that cut treatment costs, and wider testing reduced the age-standardized death rate by about two-thirds from its early-2000s peak near 27 per 100,000 to about 10. Yet HIV/AIDS still kills around 600,000 people a year, most in sub-Saharan Africa, and millions living with HIV are still not on treatment.",
+    "why": "Antiretroviral therapy scaled across low- and middle-income countries, generic competition that cut treatment costs, and wider testing reduced the age-standardized death rate by about two-thirds from its early-2000s peak near 27 per 100,000 to about 10. HIV/AIDS still kills around 600,000 people a year, most in sub-Saharan Africa, and millions living with HIV are still not on treatment.",
     "chart": [
       {
         "year": 2000,
@@ -8446,7 +8466,7 @@
     },
     "change": "−60% since 1990; −78% from the 1999 peak",
     "direction_better": "lower",
-    "why": "Most children acquire HIV from their mothers — during pregnancy, birth or breastfeeding. At the end of the 1990s there were 570,000 such new infections a year; in 2024, 120,000, more than four times fewer. The main reason is antiretroviral drugs for pregnant women with HIV, which sharply cut the risk of passing the virus to the baby. Still, more than 300 children are infected every day.",
+    "why": "Most children acquire HIV from their mothers, during pregnancy, birth or breastfeeding. At the end of the 1990s there were 570,000 such new infections a year; in 2024, 120,000, more than four times fewer. The main reason is antiretroviral drugs for pregnant women with HIV, which sharply cut the risk of passing the virus to the baby. Still, more than 300 children are infected every day.",
     "chart": [
       {
         "year": 1990,
@@ -8698,7 +8718,7 @@
     },
     "change": "−81% since 1975",
     "direction_better": "lower",
-    "why": "Atlantic hurricanes threaten the US, Mexico, Central America and the Caribbean, and every year the US National Hurricane Center checks how accurately it forecast their paths. In 1975 a three-day forecast missed by 745 km on average; in 2022, by 136 km, so a three-day forecast is now more accurate than a one-day forecast was in 1975 (217 km). The error swings from season to season, but the trend is steady, driven by computer models and satellite data. Forecasting a hurricane’s strength has proved much harder than forecasting its path.",
+    "why": "Atlantic hurricanes threaten the US, Mexico, Central America and the Caribbean, and every year the US National Hurricane Center checks how accurately it forecast their paths. In 1975 a three-day forecast missed by 745 km on average; in 2022, by 136 km, so a three-day forecast is now more accurate than a one-day forecast was in 1975 (217 km). The error swings from season to season, but the trend is steady; computer models and satellite data are behind it. Forecasting a hurricane’s strength has proved much harder than forecasting its path.",
     "chart": [
       {
         "year": 1975,
@@ -8758,7 +8778,7 @@
     },
     "change": "from 32.4% to 33.1% (1990–2019)",
     "direction_better": "lower",
-    "why": "Hypertension means blood pressure of 140/90 or higher, or taking medicine for it; it is the leading risk factor for stroke and heart attack. Over 30 years its prevalence worldwide has barely changed: about a third of adults aged 30–79, with a small peak of 34.3% in 2008. Behind this average, trends differ: the share fell in rich countries and rose in many low- and middle-income countries. And because the population has grown and aged, the number of people with hypertension has grown a lot — while only some of them are treated.",
+    "why": "Hypertension means blood pressure of 140/90 or higher, or taking medicine for it; it is the leading risk factor for stroke and heart attack. Over 30 years its prevalence worldwide has barely changed: about a third of adults aged 30–79, with a small peak of 34.3% in 2008. Behind this average, trends differ: the share fell in rich countries and rose in many low- and middle-income countries. And because the population has grown and aged, the number of people with hypertension has grown a lot, while only some of them are treated.",
     "chart": [
       {
         "year": 1990,
@@ -8822,7 +8842,7 @@
     },
     "change": "from 2.6% to 16.9% (2005–2025)",
     "direction_better": "higher",
-    "why": "Poland is a telling case of a post-socialist economy building a sizeable IT sector in twenty years: engineering education at universities, development centres of international companies and home-grown software firms lifted IT from 2.6% to 16.9% of its service exports. The path wasn’t smooth: in 2020–2022 the share held at about 14% before rising again.",
+    "why": "In twenty years Poland, a post-socialist economy, built a sizeable IT sector: engineering education at universities, development centres of international companies and home-grown software firms lifted IT from 2.6% to 16.9% of its service exports. The path wasn’t smooth: in 2020–2022 the share held at about 14% before rising again.",
     "chart": [
       {
         "year": 2005,
@@ -8890,7 +8910,7 @@
     },
     "change": "from 3.1% to 15.7% (1995–2025)",
     "direction_better": "higher",
-    "why": "Software, cloud services and remote development turned IT into one of the main items in services trade: it is now almost one in six dollars of the world’s service exports. Part of the 2020 jump (from 11.7% to 15.4%) was a pandemic effect — tourism and transport collapsed, so IT’s share rose partly at their expense; since then it has hovered between 14.3% and 15.7%.",
+    "why": "Software, cloud services and remote development turned IT into one of the main items in services trade: it is now almost one in six dollars of the world’s service exports. Part of the 2020 jump (from 11.7% to 15.4%) was a pandemic effect: tourism and transport collapsed, so IT’s share rose partly at their expense; since then it has hovered between 14.3% and 15.7%.",
     "chart": [
       {
         "year": 1995,
@@ -9265,6 +9285,10 @@
         "value": 8
       },
       {
+        "year": 2024,
+        "value": 3
+      },
+      {
         "year": 2025,
         "value": 3
       }
@@ -9354,7 +9378,7 @@
     },
     "change": "from 60.6% to 57.9% (2004–2025)",
     "direction_better": "lower",
-    "why": "Informal work means earning without a contract, paid sick leave, paid holidays or pension contributions: from street trading to working one’s own plot. Until 2018 the share of such workers in the world was slowly falling, from 60.6% to 56.8%. Then it began to rise again and stood at 57.9% in 2025. So most of the world’s workers still lack basic protection at work, and in recent years their share has not been shrinking.",
+    "why": "Informal work means earning without a contract, paid sick leave, paid holidays or pension contributions: from street trading to working one’s own plot. Until 2018 the share of such workers in the world was slowly falling, from 60.6% to 56.8%. Then it began to rise again and stood at 57.9% in 2025, so most of the world’s workers still lack basic protection at work.",
     "chart": [
       {
         "year": 2004,
@@ -9418,7 +9442,7 @@
     },
     "change": "+82% since 1980; +209% from the 1998 low",
     "direction_better": "lower",
-    "why": "The Netherlands shows that the risk is rising not just because there are more older people: this rate is counted per 100,000 people aged 85 and over, and since its 1998 low it has tripled, to 1,207 in 2023. Even within this group, though, more people are now over 90. According to Statistics Netherlands (CBS), just over 7,800 people died from falls in 2025, over three-quarters of them aged 80 or older, with the fastest rise among people over 90; the bureau links this to an ageing society.",
+    "why": "In the Netherlands the risk per person is rising: this rate is counted per 100,000 people aged 85 and over, and since its 1998 low it has tripled, to 1,207 in 2023. Even within this group, though, more people are now over 90. According to Statistics Netherlands (CBS), just over 7,800 people died from falls in 2025, over three-quarters of them aged 80 or older, with the fastest rise among people over 90; the bureau links this to an ageing society.",
     "chart": [
       {
         "year": 1980,
@@ -9478,7 +9502,7 @@
     },
     "change": "from <1% in 1995 to 74% in 2025",
     "direction_better": "higher",
-    "why": "Getting online opens education, banking, and the job market to people far from big cities — yet roughly 2.2 billion people (26%) are still offline, concentrated in Africa (~38% on average).",
+    "why": "Being online opens education, banking and the job market to people far from big cities. Roughly 2.2 billion people (26%) are still offline, concentrated in Africa (~38% on average).",
     "chart": [
       {
         "year": 1995,
@@ -9542,7 +9566,7 @@
     },
     "change": "from 0.2% to 21.9% (2005–2024)",
     "direction_better": "higher",
-    "why": "After fast growth in the early 2010s as mobile service spread, the figure almost froze: from 13.9% in 2015 to 16.7% in 2021. For years the telecom market had a single state operator; a second one started service in 2022, and growth resumed — to 21.9% in 2024. Still, almost four in five people in the country are offline.",
+    "why": "After fast growth in the early 2010s as mobile service spread, the figure almost froze: from 13.9% in 2015 to 16.7% in 2021. For years the telecom market had a single state operator; a second one started service in 2022, and growth resumed, to 21.9% in 2024. Still, almost four in five people in the country are offline.",
     "chart": [
       {
         "year": 2005,
@@ -9670,7 +9694,7 @@
     },
     "change": "from 2% to 35.7% (2005–2025)",
     "direction_better": "higher",
-    "why": "Mobile networks, cheaper smartphones and prepaid data bundles brought more than a third of the region online in twenty years — in 2005 only 2% were. Still, nearly two in three people here remain offline.",
+    "why": "Mobile networks, cheaper smartphones and prepaid data bundles brought more than a third of the region online in twenty years; in 2005 only 2% were. Still, nearly two in three people here remain offline.",
     "chart": [
       {
         "year": 2005,
@@ -9730,7 +9754,7 @@
     },
     "change": "from 3.7% to 82.5% (2005–2024)",
     "direction_better": "higher",
-    "why": "In two decades the internet became mainstream in Ukraine: first through home broadband, then — from 2015 and 2018 — through 3G and 4G mobile networks that brought fast internet to smartphones. Growth has slowed since 2021 (from 79.2% to 82.5%), and 17.5% of people still don’t use the internet.",
+    "why": "In two decades the internet became mainstream in Ukraine: first through home broadband, then (from 2015 and 2018) through 3G and 4G mobile networks that brought fast internet to smartphones. Growth has slowed since 2021 (from 79.2% to 82.5%), and 17.5% of people still don’t use the internet.",
     "chart": [
       {
         "year": 2005,
@@ -9794,7 +9818,7 @@
     },
     "change": "from 728 to 20,519 (1996–2023)",
     "direction_better": "higher",
-    "why": "The turning point came in 2002, when Pakistan replaced its old University Grants Commission with the Higher Education Commission (HEC). It funded thousands of doctoral scholarships at home and abroad, and articles rose from 1,352 in 2002 to 20,519 in 2023 — more than 15 times as many. In 2023 the count did not grow (20,955 → 20,519), but world output itself barely grew that year (less than +2%), so one year is not yet a trend.",
+    "why": "The turning point came in 2002, when Pakistan replaced its old University Grants Commission with the Higher Education Commission (HEC). It funded thousands of doctoral scholarships at home and abroad, and articles rose from 1,352 in 2002 to 20,519 in 2023, more than 15 times as many. In 2023 the count did not grow (20,955 → 20,519), but world output itself barely grew that year (less than +2%), so one year is not yet a trend.",
     "chart": [
       {
         "year": 1996,
@@ -9990,7 +10014,7 @@
     },
     "change": "from 0.98 million to 3.27 million (1996–2023)",
     "direction_better": "higher",
-    "why": "In under thirty years the number of scientific articles more than tripled, from 0.98 million in 1996 to 3.27 million in 2023. There are more researchers, and science has spread far beyond a handful of rich countries: over a quarter of 2023’s articles — 0.93 million — came from China. But this counts publications, not discoveries: it cannot say how many of the articles matter or can be reproduced.",
+    "why": "In under thirty years the number of scientific articles more than tripled, from 0.98 million in 1996 to 3.27 million in 2023. There are more researchers, and science has spread far beyond a handful of rich countries: over a quarter of 2023’s articles (0.93 million) came from China. But this counts publications, not discoveries: it cannot say how many of the articles matter or can be reproduced.",
     "chart": [
       {
         "year": 1996,
@@ -10050,7 +10074,7 @@
     },
     "change": "from 53.9% to 52.6% (2004–2025)",
     "direction_better": "higher",
-    "why": "Everything an economy produces is split between pay for work and income from capital: profits, interest and rent. Over two decades the world economy grew, but labour’s share of it barely changed: 53.9% in 2004 and 52.6% in 2025. Its high, 54.4%, came in crisis-hit 2009: in crises profits fall faster than pay. In other words, workers get roughly the same share of what the economy produces as before, and it has even shrunk slightly.",
+    "why": "Everything an economy produces is split between pay for work and income from capital: profits, interest and rent. Over two decades the world economy grew, but labour’s share of it barely changed and even shrank slightly: 53.9% in 2004 and 52.6% in 2025. Its high, 54.4%, came in crisis-hit 2009: in crises profits fall faster than pay.",
     "chart": [
       {
         "year": 2004,
@@ -10182,7 +10206,7 @@
     },
     "change": "−95% since 1978",
     "direction_better": "lower",
-    "why": "Even small doses of lead harm a child’s developing brain. In the late 1970s a typical American child aged 1–5 had 15 µg/dL of lead in their blood; in 2016, 0.7 — more than twenty times less. The main reason is the phase-out of leaded petrol, which began in the mid-1970s and ended with a full ban in 1996, plus the 1978 ban on lead paint for consumer use. The level exceeded by only the 5% most exposed children fell from 29 to 2.8 µg/dL. But no safe level of lead for children is known, and the series shown here ends in 2016.",
+    "why": "Even small doses of lead harm a child’s developing brain. In the late 1970s a typical American child aged 1–5 had 15 µg/dL of lead in their blood; in 2016, 0.7 (more than twenty times less). The main reason is the phase-out of leaded petrol, which began in the mid-1970s and ended with a full ban in 1996, plus the 1978 ban on lead paint for consumer use. The level exceeded by only the 5% most exposed children fell from 29 to 2.8 µg/dL. But no safe level of lead for children is known, and the series shown here ends in 2016.",
     "chart": [
       {
         "year": 1978,
@@ -10382,7 +10406,7 @@
     },
     "change": "+41 years since 1900",
     "direction_better": "higher",
-    "why": "The gain came not from one breakthrough but from sanitation, vaccines, antibiotics, and better nutrition together.",
+    "why": "Sanitation, vaccines, antibiotics and better nutrition added these years together; no single breakthrough did it.",
     "chart": [
       {
         "year": 1900,
@@ -10514,7 +10538,7 @@
     },
     "change": "−96% since 1940",
     "direction_better": "lower",
-    "why": "This series shows how everyday life in the US changed. Meteorologist William Roeder attributes the decline to urbanisation: before the 1940s about 300 Americans a year were killed by lightning, most of them working on farms or outdoors; then the nature of work changed, and national safety campaigns followed. Roeder came up with their slogan, “When thunder roars, go indoors.” This data ends in 2015, but according to the US National Weather Service lightning still kills about 20 people a year there.",
+    "why": "Meteorologist William Roeder attributes the decline to urbanisation: before the 1940s about 300 Americans a year were killed by lightning, most of them working on farms or outdoors; then the nature of work changed, and national safety campaigns followed. Roeder came up with their slogan, “When thunder roars, go indoors.” This data ends in 2015, but according to the US National Weather Service lightning still kills about 20 people a year there.",
     "chart": [
       {
         "year": 1940,
@@ -10898,7 +10922,7 @@
     },
     "change": "−68% from the 1982 peak",
     "direction_better": "lower",
-    "why": "Lung cancer follows smoking with a lag of several decades, and the Netherlands shows the whole cycle. In the mid-20th century most Dutch men smoked, and the lung cancer death rate rose from 24.8 in 1950 to 89.3 in 1982. As men quit and smoking became more expensive and less advertised, the rate went down, reaching 27.8 in 2023. But Dutch women took up smoking in large numbers later: their death rate rose from 7.7 in 1982 to 25.8 in 2011 and only since then has it been falling — to 21.7 in 2023.",
+    "why": "Lung cancer follows smoking with a lag of several decades, and the Netherlands shows the whole cycle. In the mid-20th century most Dutch men smoked, and the lung cancer death rate rose from 24.8 in 1950 to 89.3 in 1982. As men quit and smoking became more expensive and less advertised, the rate went down, reaching 27.8 in 2023. But Dutch women took up smoking in large numbers later: their death rate rose from 7.7 in 1982 to 25.8 in 2011 and only since then has it been falling, to 21.7 in 2023.",
     "chart": [
       {
         "year": 1950,
@@ -10962,7 +10986,7 @@
     },
     "change": "−34% since 2000",
     "direction_better": "lower",
-    "why": "Mass rollout of insecticide-treated bed nets, rapid tests, and artemisinin treatment funded through the Global Fund cut the age-standardized death rate by about a third since its early-2000s peak. Yet malaria still kills roughly 600,000 people a year, most of them children under 5, and progress has stalled near 10 per 100,000 as drug resistance spreads.",
+    "why": "Mass rollout of insecticide-treated bed nets, rapid tests, and artemisinin treatment funded through the Global Fund cut the age-standardized death rate by about a third since its early-2000s peak. Malaria still kills roughly 600,000 people a year, most of them children under 5, and progress has stalled near 10 per 100,000 as drug resistance spreads.",
     "chart": [
       {
         "year": 1990,
@@ -11070,9 +11094,9 @@
   {
     "id": "malaria-sri-lanka",
     "slug": "sri-lanka-malaria-incidence",
-    "question": "How often do people in Sri Lanka catch malaria — how many cases a year per 1,000 people living in at-risk areas?",
+    "question": "How often do people in Sri Lanka catch malaria: how many cases a year per 1,000 people living in at-risk areas?",
     "indicator": "Malaria incidence (Sri Lanka, cases per 1,000 people at risk)",
-    "value": "0 (2024) — no locally acquired cases since October 2012",
+    "value": "0 (2024), no locally acquired cases since October 2012",
     "value_num": 0,
     "unit": "per_1000",
     "as_of": 2024,
@@ -11082,7 +11106,7 @@
     },
     "change": "from 47.33 per 1,000 (2000) to 0",
     "direction_better": "lower",
-    "why": "As recently as 2000, Sri Lanka recorded 47.33 malaria cases per 1,000 people in at-risk areas. The country changed its approach: besides killing mosquitoes, it began finding and quickly treating the patients themselves — mobile clinics worked where malaria spread most, while surveillance and health education helped put out outbreaks in time. There have been no locally acquired cases since October 2012, and in 2016 WHO certified the country malaria-free. The main threat now is cases brought in from abroad: to keep the disease from returning, each one has to be found and treated in time.",
+    "why": "As recently as 2000, Sri Lanka recorded 47.33 malaria cases per 1,000 people in at-risk areas. The country changed its approach: besides killing mosquitoes, it began finding and quickly treating the patients themselves; mobile clinics worked where malaria spread most, while surveillance and health education helped put out outbreaks in time. There have been no locally acquired cases since October 2012, and in 2016 WHO certified the country malaria-free. The main threat now is cases brought in from abroad: to keep the disease from returning, each one has to be found and treated in time.",
     "chart": [
       {
         "year": 2000,
@@ -11146,7 +11170,7 @@
     },
     "change": "−61% since 2000",
     "direction_better": "lower",
-    "why": "These are deaths from extreme wasting, when the body goes without enough energy and protein for a long time. From 2000 to 2021 the death rate fell from 6.5 to 2.5 per 100,000 people, and the number of such deaths from 399,000 to 196,000 a year (WHO’s latest estimates stop at 2021). Hunger became rarer and treatment for wasting more accessible. Yet almost 200,000 deaths a year from lack of food, in a world that grows enough of it overall, is still far too many.",
+    "why": "These are deaths from extreme wasting, when the body goes without enough energy and protein for a long time. From 2000 to 2021 the death rate fell from 6.5 to 2.5 per 100,000 people, and the number of such deaths from 399,000 to 196,000 a year (WHO’s latest estimates stop at 2021). Hunger became rarer and treatment for wasting easier to get. Still, almost 200,000 people a year die from lack of food in a world that grows enough of it overall.",
     "chart": [
       {
         "year": 2000,
@@ -11342,7 +11366,7 @@
     },
     "change": "from 0% to 32.6% (2013–2025)",
     "direction_better": "higher",
-    "why": "The island nation took an unusual route. In 2016, in a deal negotiated by The Nature Conservancy, part of its foreign debt was converted into a $22 million investment in marine conservation, in exchange for a plan to protect 30% of its waters. The first zones were formally designated in 2018, and in this data the share rose from zero to 15.7% in 2019 and 32.8% in 2020. But fishing and other extraction are fully banned only in some zones, such as the waters around Aldabra atoll; the rest allows sustainable use.",
+    "why": "In 2016, in a deal negotiated by The Nature Conservancy, part of the Seychelles’ foreign debt was converted into a $22 million investment in marine conservation, in exchange for a plan to protect 30% of its waters. The first zones were formally designated in 2018, and in this data the share rose from zero to 15.7% in 2019 and 32.8% in 2020. But fishing and other extraction are fully banned only in some zones, such as the waters around Aldabra atoll; the rest allows sustainable use.",
     "chart": [
       {
         "year": 2013,
@@ -11406,7 +11430,7 @@
     },
     "change": "−40% since 2000",
     "direction_better": "lower",
-    "why": "Skilled care during birth and access to emergency help make the most dangerous complications manageable. The global rate for 2023 is 197 per 100,000 live births, but progress has slowed to roughly 0.5% a year since 2015.",
+    "why": "Skilled care during birth and emergency help when something goes wrong make the most dangerous complications treatable. The global rate for 2023 is 197 per 100,000 live births, but progress has slowed to roughly 0.5% a year since 2015.",
     "chart": [
       {
         "year": 2000,
@@ -11458,7 +11482,7 @@
     },
     "change": "from 45 to 122 countries (1970–2023)",
     "direction_better": "higher",
-    "why": "In 1970, 45 countries guaranteed such leave, and 77 did in 2000. Then the pace picked up: between 2015 and 2023 alone another 22 countries adopted the rule, bringing the total to 122. Yet in 68 of the 190 economies the World Bank tracks, the law still gives mothers no such guarantee. And a legal right alone does not show how many women actually use it.",
+    "why": "In 1970, 45 countries guaranteed such leave, and 77 did in 2000. Then the pace picked up: between 2015 and 2023 alone another 22 countries adopted the rule, bringing the total to 122. In 68 of the 190 economies the World Bank tracks, the law still gives mothers no such guarantee. And a legal right alone does not show how many women actually use it.",
     "chart": [
       {
         "year": 1970,
@@ -11508,17 +11532,17 @@
     "slug": "years-of-schooling",
     "question": "Are people getting more schooling?",
     "indicator": "Years of schooling (adults)",
-    "value": "8.8 years",
-    "value_num": 8.8,
+    "value": "9.0 years",
+    "value_num": 9,
     "unit": "years",
-    "as_of": 2023,
+    "as_of": 2025,
     "period": {
       "from": 1990,
-      "to": 2023
+      "to": 2025
     },
-    "change": "+2.9 years since 1990",
+    "change": "+3.1 years since 1990",
     "direction_better": "higher",
-    "why": "The spread of compulsory public schooling and better-educated younger cohorts replacing older ones lifted the world average from 5.9 years in 1990 to 8.8. Yet that is still short of a completed secondary education, and in the poorest regions adults average only about 6 years.",
+    "why": "The spread of compulsory public schooling and better-educated younger cohorts replacing older ones lifted the world average from 5.9 years in 1990 to 9.0. That is still short of a completed secondary education, and in the poorest regions adults average fewer than 7 years.",
     "chart": [
       {
         "year": 1990,
@@ -11526,7 +11550,7 @@
       },
       {
         "year": 2000,
-        "value": 7
+        "value": 7.1
       },
       {
         "year": 2010,
@@ -11542,14 +11566,18 @@
       },
       {
         "year": 2023,
-        "value": 8.8
+        "value": 9
+      },
+      {
+        "year": 2025,
+        "value": 9
       }
     ],
     "source": {
-      "name": "Our World in Data (UNDP, HDR 2025)",
+      "name": "Our World in Data (UNDP, HDR 2026)",
       "url": "https://ourworldindata.org/grapher/average-years-of-schooling",
       "license": "CC-BY 4.0 (Our World in Data)",
-      "accessed": "2026-06-30"
+      "accessed": "2026-12-15"
     },
     "page": "https://progresstab.app/facts/years-of-schooling",
     "interest": "education",
@@ -11750,7 +11778,7 @@
     },
     "change": "12 times more than in 1961",
     "direction_better": "higher",
-    "why": "India is the world’s largest milk producer: 248 million tonnes in 2024, about a quarter of the world total (985 million tonnes). In the 1960s it produced about 20 million tonnes, and output was not growing. In 1970 the government launched Operation Flood: millions of small farmers joined village dairy cooperatives that collected milk every day and shipped it to the cities. Yet milk per animal rose only 2.9 times (from 530 to 1,539 kg a year), so much of the growth came from more animals, which need more feed, water and pasture.",
+    "why": "India is the world’s largest milk producer: 248 million tonnes in 2024, about a quarter of the world total (985 million tonnes). In the 1960s it produced about 20 million tonnes, and output was not growing. In 1970 the government launched Operation Flood: millions of small farmers joined village dairy cooperatives that collected milk every day and shipped it to the cities. Milk per animal rose only 2.9 times (from 530 to 1,539 kg a year), so much of the growth came from more animals, which need more feed, water and pasture.",
     "chart": [
       {
         "year": 1961,
@@ -11870,7 +11898,7 @@
     },
     "change": "from 43.5% to 92.7% (2015–2025)",
     "direction_better": "higher",
-    "why": "Over a decade operators built out 4G networks while equipment got cheaper, so mobile internet is now within reach of more than 9 in 10 people. But coverage isn’t use: only 73.6% of people use the internet (ITU, 2025) — the cost of a smartphone and data and a lack of skills hold many back — and more than 7% of people still live beyond 4G reach.",
+    "why": "Over a decade operators built out 4G networks while equipment got cheaper, so mobile internet is now within reach of more than 9 in 10 people. But coverage isn’t use: only 73.6% of people use the internet (ITU, 2025); the cost of a smartphone and data and a lack of skills hold many back, and more than 7% of people still live beyond 4G reach.",
     "chart": [
       {
         "year": 2015,
@@ -11930,7 +11958,7 @@
     },
     "change": "from 1.9% of income in 2021 to 1.1% in 2024",
     "direction_better": "lower",
-    "why": "Competition among carriers, cheaper smartphones, and affordability policy pushed the global median price of mobile broadband down from 1.9% of income per person in 2021 to 1.1% in 2024 — yet people in low-income countries still pay roughly 19 times that income share compared with high-income countries, and 68 of 208 countries still haven’t crossed the UN’s 2%-of-income affordability line.",
+    "why": "Competition among carriers, cheaper smartphones, and affordability policy pushed the global median price of mobile broadband down from 1.9% of income per person in 2021 to 1.1% in 2024. People in low-income countries still pay roughly 19 times as large a share of their income as people in high-income countries, and 68 of 208 countries still haven’t crossed the UN’s 2%-of-income affordability line.",
     "chart": [
       {
         "year": 2021,
@@ -12018,7 +12046,7 @@
     },
     "change": "from 11.4% to 40% (2014–2024)",
     "direction_better": "higher",
-    "why": "Mobile money is an account tied to a phone number: you can pay and send money without a bank branch and top up with cash at an agent in a nearby shop. Agent networks built by telecom operators lifted the share of adults with such an account from 11.4% to 40% in ten years — 2.5 times the world average (16%). Still, six in ten adults in the region don’t have one.",
+    "why": "Mobile money is an account tied to a phone number: you can pay and send money without a bank branch and top up with cash at an agent in a nearby shop. Agent networks built by telecom operators lifted the share of adults with such an account from 11.4% to 40% in ten years, 2.5 times the world average (16%). Still, six in ten adults in the region don’t have one.",
     "chart": [
       {
         "year": 2014,
@@ -12062,7 +12090,7 @@
     },
     "change": "from 73.9% to 82.3% (2019–2025)",
     "direction_better": "higher",
-    "why": "Cheaper handsets and plans added more than 8 percentage points in six years: more than four in five people aged 10 and over now own a mobile phone. Women still lag behind men — 77.9% versus 86.8%.",
+    "why": "Cheaper handsets and plans added more than 8 percentage points in six years: more than four in five people aged 10 and over now own a mobile phone. Women still lag behind men: 77.9% versus 86.8%.",
     "chart": [
       {
         "year": 2019,
@@ -12118,7 +12146,7 @@
     },
     "change": "from 1.7 to 90.4 (2000–2025)",
     "direction_better": "higher",
-    "why": "Competition between operators, prepaid plans with no contract and cheap handsets made mobile phones commonplace in the region: 1.7 SIM subscriptions per 100 people in 2000, 90.4 in 2025. But these are subscriptions, not people — one person often holds several SIM cards — so the share of people who actually own a phone is noticeably lower.",
+    "why": "Competition between operators, prepaid plans with no contract and cheap handsets made mobile phones commonplace in the region: 1.7 SIM subscriptions per 100 people in 2000, 90.4 in 2025. But these are subscriptions, not people (one person often holds several SIM cards), so the share of people who actually own a phone is noticeably lower.",
     "chart": [
       {
         "year": 2000,
@@ -12242,7 +12270,7 @@
     },
     "change": "−28% from the 1965 peak",
     "direction_better": "higher",
-    "why": "NASA’s budget is a public space-research spending series more than 60 years long, and it shows how a government’s willingness to pay for this research changes. At the height of the Moon programme, in 1966, NASA received 4.4% of all US federal spending. After Apollo its budget fell, and since the late 1980s it has stayed at roughly $18–25 billion a year in 2020 dollars, while its share of federal spending shrank to about 0.5% in 2013. Since the 2013 low ($19 billion) the budget has been rising slowly, to $24.8 billion in 2022, but it is still more than a quarter below 1965.",
+    "why": "Over more than 60 years NASA’s budget has risen and fallen with the government’s willingness to pay for space research. At the height of the Moon programme, in 1966, NASA received 4.4% of all US federal spending. After Apollo its budget fell, and since the late 1980s it has stayed at roughly $18–25 billion a year in 2020 dollars, while its share of federal spending shrank to about 0.5% in 2013. Since the 2013 low ($19 billion) the budget has been rising slowly, to $24.8 billion in 2022, but it is still more than a quarter below 1965.",
     "chart": [
       {
         "year": 1960,
@@ -12522,7 +12550,7 @@
     },
     "change": "−53% since 1990",
     "direction_better": "lower",
-    "why": "Skilled birth attendance, basic antiseptics, and newborn care made the first weeks of life far safer — the global rate fell from 37 to 17 per 1,000 live births between 1990 and 2024. But progress here trails older children: neonatal deaths now make up 47% of all under-5 deaths, meaning 2.3 million newborns still die in their first month every year.",
+    "why": "Skilled birth attendance, basic antiseptics, and newborn care made the first weeks of life far safer: the global rate fell from 37 to 17 per 1,000 live births between 1990 and 2024. Progress here has been slower than for older children: newborns now account for 47% of all under-5 deaths, and 2.3 million still die in their first month every year.",
     "chart": [
       {
         "year": 1990,
@@ -12562,7 +12590,7 @@
   {
     "id": "neonatal-tetanus-world",
     "slug": "world-neonatal-tetanus",
-    "question": "How often is newborn tetanus reported worldwide — how many cases per million people?",
+    "question": "How often is newborn tetanus reported worldwide: how many cases per million people?",
     "indicator": "Reported cases of neonatal tetanus (world, per million people)",
     "value": "0.52 per million",
     "value_num": 0.52,
@@ -12642,7 +12670,7 @@
     },
     "change": "−65% from 1995 peak",
     "direction_better": "lower",
-    "why": "Condoms, antiretroviral treatment that makes the virus undetectable and non-transmissible, PrEP, and harm-reduction programs for people who inject drugs cut new HIV infections by 65% from the 1995 peak (3.5 million a year) — but progress has been uneven: the total barely moved from 2010 to 2015 (2.1 million both years), and the 1.2 million new infections in 2025 are still more than three times the UN’s 2025 target of under 370,000.",
+    "why": "Condoms, antiretroviral treatment that makes the virus undetectable and non-transmissible, PrEP, and harm-reduction programs for people who inject drugs cut new HIV infections by 65% from the 1995 peak (3.5 million a year), but progress has been uneven: the total barely moved from 2010 to 2015 (2.1 million both years), and the 1.2 million new infections in 2025 are still more than three times the UN’s 2025 target of under 370,000.",
     "chart": [
       {
         "year": 1995,
@@ -12698,7 +12726,7 @@
     },
     "change": "−35% since 2010",
     "direction_better": "lower",
-    "why": "Neglected tropical diseases are some twenty diseases of poverty, from trachoma, which causes blindness, to elephantiasis and intestinal worms. WHO counts the people who need mass preventive treatment or care. From 2010 to 2024 their number fell by 780 million, from 2.19 to 1.41 billion: drug companies donate the medicines for mass treatment free of charge, and more and more countries are getting rid of individual diseases altogether. Yet between 2016 and 2020 the number barely moved (1.76 and 1.73 billion), and WHO’s goal for 2030 is 90% fewer people needing such interventions.",
+    "why": "Neglected tropical diseases are some twenty diseases of poverty, from trachoma, which causes blindness, to elephantiasis and intestinal worms. WHO counts the people who need mass preventive treatment or care. From 2010 to 2024 their number fell by 780 million, from 2.19 to 1.41 billion: drug companies donate the medicines for mass treatment free of charge, and more and more countries are getting rid of individual diseases altogether. The number barely moved between 2016 and 2020 (1.76 and 1.73 billion), and WHO’s goal for 2030 is 90% fewer people needing such interventions.",
     "chart": [
       {
         "year": 2010,
@@ -12946,7 +12974,7 @@
     },
     "change": "from 17.7% to 60.6% (1993–2021)",
     "direction_better": "higher",
-    "why": "Diarrhoea is still one of the leading causes of death in children under five, and the simplest treatment is a packet of oral rehydration salts: a mix of salts and glucose dissolved in clean water to replace the fluid the body has lost. In 1993, 17.7% of sick children in South Asia got such a packet; in 2021, 60.6%, as health workers began handing out the packets. Yet four in ten sick children still go without.",
+    "why": "Diarrhoea is still one of the leading causes of death in children under five, and the simplest treatment is a packet of oral rehydration salts: a mix of salts and glucose dissolved in clean water to replace the fluid the body has lost. In 1993, 17.7% of sick children in South Asia got such a packet; in 2021, 60.6%, as health workers began handing out the packets. Four in ten sick children still go without.",
     "chart": [
       {
         "year": 1993,
@@ -12998,7 +13026,7 @@
     },
     "change": "from 34.2% to 9.9% (2000–2023)",
     "direction_better": "lower",
-    "why": "In 2002 Thailand introduced universal health coverage: everyone without insurance through their job gained the right to care in public facilities for a token fee or free. The share people pay themselves fell from 34.2% in 2000 to 9.9% in 2023 — below the world average (17.3%). Thailand showed that universal coverage is possible without being a rich country. But the decline has stopped lately: since 2016 the share has hovered between 8.7% and 11.8%.",
+    "why": "In 2002 Thailand introduced universal health coverage: everyone without insurance through their job gained the right to care in public facilities for a token fee or free. The share people pay themselves fell from 34.2% in 2000 to 9.9% in 2023, below the world average (17.3%). But the decline has stopped lately: since 2016 the share has hovered between 8.7% and 11.8%.",
     "chart": [
       {
         "year": 2000,
@@ -13727,7 +13755,7 @@
     "id": "plastic-production-world",
     "slug": "world-plastic-production",
     "question": "How much plastic did the world produce in 2019?",
-    "indicator": "Plastic production — polymer resins and fibres (world, million tonnes per year)",
+    "indicator": "Plastic production, polymer resins and fibres (world, million tonnes per year)",
     "value": "460 Mt",
     "value_num": 460,
     "unit": "mt",
@@ -14042,7 +14070,7 @@
     },
     "change": "−99.9% since 1988",
     "direction_better": "lower",
-    "why": "Vaccination narrowed endemic spread to two countries, but reaching zero means holding coverage — 2023 (12 cases) was a record low, then cases jumped to 99 in 2024 (Afghanistan and Pakistan) before easing back to 40 in 2025, still 3x above the 2023 low.",
+    "why": "Vaccination narrowed endemic spread to two countries, but reaching zero means holding coverage: 2023 (12 cases) was a record low, then cases jumped to 99 in 2024 (Afghanistan and Pakistan) before easing back to 40 in 2025, still 3x above the 2023 low.",
     "chart": [
       {
         "year": 1988,
@@ -14294,7 +14322,7 @@
     },
     "change": "from 22.6% to 18.3% (2000–2021)",
     "direction_better": "lower",
-    "why": "These four groups of diseases are the main causes of death in middle age. The probability of dying from them between 30 and 70 fell from 22.6% in 2000 to 18.3% in 2021, helped by less smoking, drugs for blood pressure and cholesterol, and earlier detection of cancer. But progress has slowed: since 2015 the rate has dropped only from 18.9% to 18.3%. UN countries set a goal of cutting this premature mortality by a third from its 2015 level by 2030, to about 12.6% — at the current pace it will not be met.",
+    "why": "These four groups of diseases are the main causes of death in middle age. The probability of dying from them between 30 and 70 fell from 22.6% in 2000 to 18.3% in 2021, helped by less smoking, drugs for blood pressure and cholesterol, and earlier detection of cancer. But progress has slowed: since 2015 the rate has dropped only from 18.9% to 18.3%. UN countries set a goal of cutting this premature mortality by a third from its 2015 level by 2030, to about 12.6%; at the current pace it will not be met.",
     "chart": [
       {
         "year": 2000,
@@ -14414,7 +14442,7 @@
     },
     "change": "from 6.4% to 54.3% (2019–2025)",
     "direction_better": "higher",
-    "why": "India has one of the world’s largest school systems, so the change here is vast: in six years the share of primary schools with internet for teaching rose more than eightfold, from 6.4% in 2019 to 54.3% in 2025. Cheaper connectivity and government efforts to digitise schools helped. Still, almost half of India’s primary schools have no internet for teaching.",
+    "why": "India has one of the world’s largest school systems, and in six years the share of its primary schools with internet for teaching rose more than eightfold, from 6.4% in 2019 to 54.3% in 2025. Cheaper connectivity and government efforts to digitise schools helped. Still, almost half of India’s primary schools have no internet for teaching.",
     "chart": [
       {
         "year": 2019,
@@ -14898,7 +14926,7 @@
     },
     "change": "from 7 to 169 parties (1975–2015)",
     "direction_better": "higher",
-    "why": "The convention protecting marshes, lakes, floodplains and other wetlands was signed in the Iranian town of Ramsar in 1971 and came into force in 1975, with 7 parties. By 2015 there were 169, and the data in this series ends there. But membership is a commitment, not a measurement: the number of parties says nothing about how much wetland has actually been saved.",
+    "why": "The convention protecting marshes, lakes, floodplains and other wetlands was signed in the Iranian town of Ramsar in 1971 and came into force in 1975, with 7 parties. By 2015 there were 169, and the data in this series ends there. But the number of parties says nothing about how much wetland has actually been saved.",
     "chart": [
       {
         "year": 1975,
@@ -15086,7 +15114,7 @@
     },
     "change": "from 2.46% to 3.09% (1996–2023); −18% from the 2009 peak",
     "direction_better": "higher",
-    "why": "Finland shows how a whole country’s research can hinge on one company. According to an IMF working paper, Nokia’s research in Finland in 2008 made up about half of all business R&D spending in the country and 37% of its total R&D spending. When Nokia’s crisis began in 2008 and it left the phone market in 2014, R&D fell from 3.73% of GDP (2009) to 2.75% (2016). It has been recovering slowly since — 3.09% in 2023 — but is still well short of the peak.",
+    "why": "According to an IMF working paper, Nokia’s research in Finland in 2008 made up about half of all business R&D spending in the country and 37% of its total R&D spending. When Nokia’s crisis began in 2008 and it left the phone market in 2014, R&D fell from 3.73% of GDP (2009) to 2.75% (2016). It has been recovering slowly since (3.09% in 2023) but is still well short of the peak.",
     "chart": [
       {
         "year": 1996,
@@ -15154,7 +15182,7 @@
     },
     "change": "from 1.96% to 2.6% (1996–2023)",
     "direction_better": "higher",
-    "why": "For almost twenty years, from 1996 to 2013, the world spent about 2% of GDP on research and development: science got more money only because the economy itself grew. After 2013 the share moved up — 2.26% in 2019 and 2.6% in 2023, with a visible step in 2020 — so over the decade research spending grew faster than GDP. But that is a rise of only 0.6 percentage points in a decade, and it is an average: it says nothing about how the money is spread across countries.",
+    "why": "For almost twenty years, from 1996 to 2013, the world spent about 2% of GDP on research and development: science got more money only because the economy itself grew. After 2013 the share moved up (2.26% in 2019 and 2.6% in 2023, with a visible step in 2020), so over the decade research spending grew faster than GDP. But that is a rise of only 0.6 percentage points in a decade, and it is an average: it says nothing about how the money is spread across countries.",
     "chart": [
       {
         "year": 1996,
@@ -15290,7 +15318,7 @@
     },
     "change": "−10% since 1995",
     "direction_better": "higher",
-    "why": "In eleven years, from 1995 to 2006, the region’s index fell from 0.85 to 0.79, and by 2015 it was 0.77. Since then it has stayed at 0.77. That is not a recovery, and the flat line needs care: between Red List reassessments, and after the latest one, the index is extended in a straight line, so it means the recent assessments found little net change rather than a pause measured year by year.",
+    "why": "In eleven years, from 1995 to 2006, the region’s index fell from 0.85 to 0.79, and by 2015 it was 0.77. Since then it has stayed at 0.77. Between Red List reassessments, and after the latest one, the index is extended in a straight line, so the flat stretch means the recent assessments found little net change; it was not measured year by year.",
     "chart": [
       {
         "year": 1995,
@@ -15794,7 +15822,7 @@
     },
     "change": "from 484 to 2,645 per million (2003–2023)",
     "direction_better": "higher",
-    "why": "Turkey is a telling case of a country building up research fast from a low base. Between 2003 and 2023 its researchers per million people rose more than fivefold, from 484 to 2,645, fastest after 2015. In 2017 business funded more research than the government, partly thanks to tax incentives. Yet even after this growth it remains below Poland (3,675 in 2023).",
+    "why": "Between 2003 and 2023 Turkey’s researchers per million people rose more than fivefold, from 484 to 2,645, fastest after 2015. In 2017 business funded more research than the government, partly thanks to tax incentives. Even after this growth it remains below Poland (3,675 in 2023).",
     "chart": [
       {
         "year": 2003,
@@ -15910,7 +15938,7 @@
     },
     "change": "from 166 thousand to 570 thousand (2004–2023)",
     "direction_better": "higher",
-    "why": "Swiss-Prot is the part of the open UniProt database in which human curators check and describe every protein entry, weighing computer predictions against the research literature. Until 2009 it grew fast, from 166 thousand to 514 thousand entries, then almost stopped: 570 thousand in 2023. Meanwhile the automatically annotated section, TrEMBL, has grown to hundreds of millions of entries. Reading a protein’s sequence is now far easier than checking what is known about it.",
+    "why": "Swiss-Prot is the part of the open UniProt database in which human curators check and describe every protein entry, weighing computer predictions against the research literature. Until 2009 it grew fast, from 166 thousand to 514 thousand entries, then almost stopped: 570 thousand in 2023. Meanwhile the automatically annotated section, TrEMBL, has grown to hundreds of millions of entries.",
     "chart": [
       {
         "year": 2004,
@@ -16034,7 +16062,7 @@
     },
     "change": "from 47.5% to 39.3% (1995–2024)",
     "direction_better": "lower",
-    "why": "Brazil shows that inequality can fall for decades. Between 1995 and 2015 the richest tenth of Brazilians saw their share of the country’s income drop from 47.5% to 40.9%, helped by rising minimum wages and Bolsa Família, a cash-transfer programme for poor families launched in 2003. The share then rose again, to 42.5% in 2018; it was 41.5% in 2021 and fell to 39.3% in 2024. Even so, each person in the richest 10% still receives almost six times as much on average as a person in the other 90%.",
+    "why": "Between 1995 and 2015 the richest tenth of Brazilians saw their share of the country’s income drop from 47.5% to 40.9%, helped by rising minimum wages and Bolsa Família, a cash-transfer programme for poor families launched in 2003. The share then rose again, to 42.5% in 2018; it was 41.5% in 2021 and fell to 39.3% in 2024. Even so, each person in the richest 10% still receives almost six times as much on average as a person in the other 90%.",
     "chart": [
       {
         "year": 1995,
@@ -16166,7 +16194,7 @@
     },
     "change": "−85% since 1970",
     "direction_better": "lower",
-    "why": "Japan shows how far road deaths can be cut in half a century: 21,795 people died in road crashes in 1970 and 3,216 in 2022, almost seven times fewer. Safer roads and cars, stricter rules and faster emergency care worked together — but not in a straight line: from the end of the 1970s deaths climbed back for more than a decade, to 14,888 in 1992. And even now almost nine people die on the country’s roads every day.",
+    "why": "Japan shows how far road deaths can be cut in half a century: 21,795 people died in road crashes in 1970 and 3,216 in 2022, almost seven times fewer. Safer roads and cars, stricter rules and faster emergency care worked together, but not in a straight line: from the end of the 1970s deaths climbed back for more than a decade, to 14,888 in 1992. And even now almost nine people die on the country’s roads every day.",
     "chart": [
       {
         "year": 1970,
@@ -16230,7 +16258,7 @@
     },
     "change": "−91% since 1970",
     "direction_better": "lower",
-    "why": "Spain is a telling case: over half a century, passenger-kilometres travelled on its roads more than tripled, yet the risk of dying per distance travelled fell from 49.3 deaths per billion passenger-kilometres in 1970 to 4.4 in 2021. It fell especially fast after 2006, when a penalty-points driving licence came in: from 10.5 to 4.8 by 2014. But since then it has barely changed.",
+    "why": "Over half a century, passenger-kilometres travelled on Spain’s roads more than tripled, yet the risk of dying per distance travelled fell from 49.3 deaths per billion passenger-kilometres in 1970 to 4.4 in 2021. It fell especially fast after 2006, when a penalty-points driving licence came in: from 10.5 to 4.8 by 2014. But since then it has barely changed.",
     "chart": [
       {
         "year": 1970,
@@ -16290,7 +16318,7 @@
     },
     "change": "−16% since 2010",
     "direction_better": "lower",
-    "why": "The global road death rate fell from about 18 to 15 per 100,000 people between 2010 and 2021, even as world population grew by nearly a billion and the vehicle fleet more than doubled — the result of safer vehicles, speed limits, and better-engineered roads working together, not one breakthrough. Still, about 1.19 million people die on the roads every year (92% of them in low- and middle-income countries), only six countries (2022) meet WHO best-practice legislation across all five key risk factors, and the rate even ticked back up from 14 to 15 in 2021 after the pandemic-era dip.",
+    "why": "The global road death rate fell from about 18 to 15 per 100,000 people between 2010 and 2021, while world population grew by nearly a billion and the vehicle fleet more than doubled. Safer vehicles, speed limits and better-engineered roads did it together. Still, about 1.19 million people die on the roads every year (92% of them in low- and middle-income countries), only six countries (2022) meet WHO best-practice legislation across all five key risk factors, and the rate ticked back up from 14 to 15 in 2021 after the pandemic-era dip.",
     "chart": [
       {
         "year": 2010,
@@ -16506,7 +16534,7 @@
     },
     "change": "from 3.4 to 14 years (1971–2019)",
     "direction_better": "higher",
-    "why": "Morocco shows a long stall followed by a steady climb: in less than half a century school life expectancy more than quadrupled. The rise was not even: from 1984 to 1991 it stood still (6.7 and 6.5 years) before climbing again. Since 2000 the country has worked under its National Charter for Education and Training, and since 2008 families in poor rural areas have received cash for keeping their children in school (the Tayssir programme). But the indicator adds all levels together and does not show how many children actually reach the final grade.",
+    "why": "In less than half a century school life expectancy in Morocco more than quadrupled. The rise was not even: from 1984 to 1991 it stood still (6.7 and 6.5 years) before climbing again. Since 2000 the country has worked under its National Charter for Education and Training, and since 2008 families in poor rural areas have received cash for keeping their children in school (the Tayssir programme). But the indicator adds all levels together and does not show how many children actually reach the final grade.",
     "chart": [
       {
         "year": 1971,
@@ -16758,7 +16786,7 @@
     },
     "change": "−95% since 1990",
     "direction_better": "lower",
-    "why": "Sleeping sickness is spread by tsetse flies; untreated, it attacks the brain and is usually fatal. DR Congo accounts for most of the world’s cases, so it is where you can see whether the disease is being overcome. In the 1990s, when mass screening lapsed, cases rose to 26,318 in 1998. Since then mobile teams have screened villages, simpler drugs have arrived — including fexinidazole tablets, which need no hospital drip — and flies are caught with insecticide traps. In 2024, 330 cases were reported. But only the patients who are found get counted, so the search has to go on even as cases become rare.",
+    "why": "Sleeping sickness is spread by tsetse flies; untreated, it attacks the brain and is usually fatal. DR Congo accounts for most of the world’s cases, so it is where you can see whether the disease is being overcome. In the 1990s, when mass screening lapsed, cases rose to 26,318 in 1998. Since then mobile teams have screened villages, simpler drugs have arrived (including fexinidazole tablets, which need no hospital drip), and flies are caught with insecticide traps. In 2024, 330 cases were reported. But only the patients who are found get counted, so the search has to go on even as cases become rare.",
     "chart": [
       {
         "year": 1990,
@@ -17198,7 +17226,7 @@
     },
     "change": "−90% since 2010",
     "direction_better": "lower",
-    "why": "When solar power is cheaper than fossil fuels, leaving coal becomes an economic choice, not only an environmental one — though 2024 brought IRENA's first year-on-year uptick in LCOE in a decade, the long-run decline since 2010 (−90%) remains unprecedented.",
+    "why": "Once solar power is cheaper than fossil fuels, leaving coal makes economic sense as well as environmental sense. In 2024 IRENA recorded the first year-on-year uptick in solar LCOE in a decade, a small step back after the −90% fall since 2010.",
     "chart": [
       {
         "year": 2010,
@@ -17358,7 +17386,7 @@
       }
     ],
     "source": {
-      "name": "Nemet; Farmer & Lafond; IRENA — via Our World in Data",
+      "name": "Nemet; Farmer & Lafond; IRENA, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/solar-pv-prices?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: IRENA (2025) and other sources",
       "accessed": "2026-10-29"
@@ -17382,7 +17410,7 @@
     },
     "change": "from 0.2% in 2000",
     "direction_better": "higher",
-    "why": "Solar and wind already supply about 17% of the world's electricity, up from 0.2% in 2000, but most of it still comes from fossil fuels, so clean energy is far from done.",
+    "why": "Solar and wind supplied 0.2% of the world's electricity in 2000 and supply about 17% now. Most electricity still comes from fossil fuels.",
     "chart": [
       {
         "year": 2000,
@@ -17409,6 +17437,10 @@
         "value": 13.4
       },
       {
+        "year": 2024,
+        "value": 15
+      },
+      {
         "year": 2025,
         "value": 17.3
       }
@@ -17417,7 +17449,7 @@
       "name": "Our World in Data",
       "url": "https://ourworldindata.org/renewable-energy",
       "license": "CC-BY 4.0 (Our World in Data)",
-      "accessed": "2026-07-25"
+      "accessed": "2026-12-17"
     },
     "page": "https://progresstab.app/facts/renewable-electricity-share",
     "interest": "energy",
@@ -17630,7 +17662,7 @@
     },
     "change": "−84% since 1951",
     "direction_better": "lower",
-    "why": "Japan long had one of the world’s highest stomach cancer death rates. Each new generation was less likely to pick up the main cause of the disease, the bacterium Helicobacter pylori, thanks to clean water and better hygiene, and as refrigerators spread people ate less salted and pickled food. The country also introduced mass stomach screening early, so cancers are more often found at an early stage. In 2023 the death rate was 8.2 — still far higher than, for example, in the United States (1.8 in 2022).",
+    "why": "Japan long had one of the world’s highest stomach cancer death rates. Each new generation was less likely to pick up the main cause of the disease, the bacterium Helicobacter pylori, thanks to clean water and better hygiene, and as refrigerators spread people ate less salted and pickled food. The country also introduced mass stomach screening early, so cancers are more often found at an early stage. In 2023 the death rate was 8.2, still far higher than, for example, in the United States (1.8 in 2022).",
     "chart": [
       {
         "year": 1951,
@@ -17690,7 +17722,7 @@
     },
     "change": "−99% since the 1960s",
     "direction_better": "lower",
-    "why": "Bangladesh shows what preparedness can do. After Cyclone Bhola, the Bangladesh Red Crescent Society set up the Cyclone Preparedness Programme: it now has 76,000 volunteers, half of them women, and the country has more than 14,000 cyclone shelters. In the 2010s storms killed on average 0.037 people per 100,000 a year, more than a thousand times fewer than in the 1970s (44.4), though in the 1990s the rate was still 12.5. But there are still not enough cyclone shelters for the 35 million people living near the coast, and after Cyclone Amphan in 2020, which killed 26 people, families lost crops and cattle much as before: saving lives has improved faster than saving livelihoods.",
+    "why": "After Cyclone Bhola, the Bangladesh Red Crescent Society set up the Cyclone Preparedness Programme: it now has 76,000 volunteers, half of them women, and the country has more than 14,000 cyclone shelters. In the 2010s storms killed on average 0.037 people per 100,000 a year, more than a thousand times fewer than in the 1970s (44.4), though in the 1990s the rate was still 12.5. But there are still not enough cyclone shelters for the 35 million people living near the coast, and after Cyclone Amphan in 2020, which killed 26 people, families lost crops and cattle much as before: saving lives has improved faster than saving livelihoods.",
     "chart": [
       {
         "year": 1960,
@@ -17798,7 +17830,7 @@
     },
     "change": "+40% since 1990",
     "direction_better": "lower",
-    "why": "Stunting is a sign of long-term undernutrition and frequent illness in early childhood, and its effects last a lifetime. The share of stunted children in the region fell from 43.2% in 2000 to 32.3% in 2024. But there are ever more children here, so the numbers tell a different story: 42.8 million in 1990 and 59.6 million in 2024. Over the same period the number of stunted children in South Asia almost halved, from 106 to 56.4 million, and Sub-Saharan Africa now has more of them.",
+    "why": "Stunting is a sign of long-term undernutrition and frequent illness in early childhood, and its effects last a lifetime. The share of stunted children in the region fell from 43.2% in 2000 to 32.3% in 2024. But there are ever more children here, so the number of stunted children grew: 42.8 million in 1990 and 59.6 million in 2024. Over the same period the number of stunted children in South Asia almost halved, from 106 to 56.4 million, and Sub-Saharan Africa now has more of them.",
     "chart": [
       {
         "year": 1990,
@@ -18178,7 +18210,7 @@
     },
     "change": "from 9.8% to 59.8% (2005–2025)",
     "direction_better": "higher",
-    "why": "Uzbekistan shows how fast access to higher education can widen: from 2005 to 2017 the ratio stayed around 8–10%, and by 2025 it had risen to 59.8% (the ratio counts all students, whatever their age or mode of study). According to the ministry the country now has 207 universities, including 74 non-state ones and 32 foreign universities and branches, with 1.7 million students, six times as many as in 2017. The ratio grew fastest in 2022–2024, and growth slowed in 2025, from 56.5% to 59.8%.",
+    "why": "From 2005 to 2017 Uzbekistan’s ratio stayed around 8–10%, and by 2025 it had risen to 59.8% (the ratio counts all students, whatever their age or mode of study). According to the ministry the country now has 207 universities, including 74 non-state ones and 32 foreign universities and branches, with 1.7 million students, six times as many as in 2017. The ratio grew fastest in 2022–2024, and growth slowed in 2025, from 56.5% to 59.8%.",
     "chart": [
       {
         "year": 2005,
@@ -18374,7 +18406,7 @@
     },
     "change": "−13.6 pts since 2000",
     "direction_better": "lower",
-    "why": "Higher tobacco taxes, advertising bans, and pack warning labels under the WHO Framework Convention on Tobacco Control cut the share of adults who use tobacco from 33.1% in 2000 to 19.5% in 2024. Yet roughly one in five adults, about 1.2 billion people (WHO, 2024), still use tobacco, and it kills more than 7 million of them every year.",
+    "why": "Higher tobacco taxes, advertising bans, and pack warning labels under the WHO Framework Convention on Tobacco Control cut the share of adults who use tobacco from 33.1% in 2000 to 19.5% in 2024. Roughly one in five adults, about 1.2 billion people (WHO, 2024), still use tobacco, and it kills more than 7 million of them every year.",
     "chart": [
       {
         "year": 2000,
@@ -18550,7 +18582,7 @@
     },
     "change": "+21% since 1990",
     "direction_better": "lower",
-    "why": "The EU cut its total CO₂ emissions by more than a third, from 3,870 to 2,485 million tonnes between 1990 and 2023 — but transport is lagging behind. Its emissions grew until 2007, to 843 million tonnes, and since 2009, apart from the pandemic year 2020, they have hovered between 753 and 813 million tonnes; in 2023 they were 774 million, 21% more than in 1990.",
+    "why": "The EU cut its total CO₂ emissions by more than a third, from 3,870 to 2,485 million tonnes between 1990 and 2023, but transport is lagging behind. Its emissions grew until 2007, to 843 million tonnes, and since 2009, apart from the pandemic year 2020, they have hovered between 753 and 813 million tonnes; in 2023 they were 774 million, 21% more than in 1990.",
     "chart": [
       {
         "year": 1990,
@@ -18626,7 +18658,7 @@
     },
     "change": "+80% since 1990",
     "direction_better": "lower",
-    "why": "With ever more cars, freight and flights, transport’s CO₂ emissions rose almost every year: from 4.62 billion tonnes in 1990 to 8.36 billion in 2019. The pandemic cut them to 7.24 billion for a year. The best news here is modest: growth has slowed, and emissions in 2023 were the same as in 2018, 8.28 billion tonnes. They have not started to fall yet.",
+    "why": "With ever more cars, freight and flights, transport’s CO₂ emissions rose almost every year: from 4.62 billion tonnes in 1990 to 8.36 billion in 2019. The pandemic cut them to 7.24 billion for a year. Growth has slowed since: emissions in 2023 were the same as in 2018, 8.28 billion tonnes. They have not started to fall yet.",
     "chart": [
       {
         "year": 1990,
@@ -18827,7 +18859,7 @@
     "id": "tree-cover-loss-indonesia",
     "slug": "indonesia-tree-cover-loss",
     "question": "How much tree cover did Indonesia lose in 2024?",
-    "indicator": "Tree-cover loss — trees over 5 m tall, from any cause (Indonesia, million hectares per year)",
+    "indicator": "Tree-cover loss from any cause, trees over 5 m tall (Indonesia, million hectares per year)",
     "value": "1.12 million",
     "value_num": 1.12,
     "unit": "million",
@@ -18910,7 +18942,7 @@
     },
     "change": "−69% since 2000",
     "direction_better": "lower",
-    "why": "Standardized diagnosis, free rifampicin-based treatment, and combined TB and HIV care scaled across low-income countries cut the death rate by roughly two-thirds since 2000. Yet tuberculosis still kills about 1.2 million people a year, and drug-resistant strains and millions of undiagnosed cases remain.",
+    "why": "Standardized diagnosis, free rifampicin-based treatment, and combined TB and HIV care scaled across low-income countries cut the death rate by roughly two-thirds since 2000. Tuberculosis still kills about 1.2 million people a year, and drug-resistant strains and millions of undiagnosed cases remain.",
     "chart": [
       {
         "year": 2000,
@@ -19010,7 +19042,7 @@
   {
     "id": "uhc-service-coverage-world",
     "slug": "world-health-service-coverage-index",
-    "question": "How fully do the world’s health systems cover essential services — on a scale from 0 to 100?",
+    "question": "How fully do the world’s health systems cover essential services, on a scale from 0 to 100?",
     "indicator": "Universal health coverage service coverage index (world, 0 to 100)",
     "value": "71 out of 100 (2023)",
     "value_num": 71,
@@ -19140,25 +19172,25 @@
     "slug": "world-hunger",
     "question": "Is world hunger falling?",
     "indicator": "Chronic hunger worldwide",
-    "value": "8.2%",
-    "value_num": 8.2,
+    "value": "7.8%",
+    "value_num": 7.8,
     "unit": "percent",
-    "as_of": 2024,
+    "as_of": 2025,
     "period": {
       "from": 2000,
-      "to": 2024
+      "to": 2025
     },
-    "change": "−4.5 pts since 2000",
+    "change": "−5.0 pts since 2000",
     "direction_better": "lower",
-    "why": "Rising farm productivity, incomes, and food-security and social-protection programs widened access to food, cutting the share from about 13% in 2000 to 8.2%. Yet roughly 1 in 12 people, about 673 million, still face chronic hunger, and the rate is still above its 7.5% pre-pandemic level.",
+    "why": "Rising farm productivity and incomes, plus food-security and social-protection programs, cut the share of chronically hungry people from about 13% in 2000 to 7.8%. That is still roughly 1 in 13 people, about 645 million, and the rate remains above its 7.5% pre-pandemic level.",
     "chart": [
       {
         "year": 2000,
-        "value": 12.7
+        "value": 12.8
       },
       {
         "year": 2005,
-        "value": 12
+        "value": 12.1
       },
       {
         "year": 2010,
@@ -19166,7 +19198,7 @@
       },
       {
         "year": 2015,
-        "value": 7.7
+        "value": 8
       },
       {
         "year": 2019,
@@ -19174,18 +19206,22 @@
       },
       {
         "year": 2021,
-        "value": 8.8
+        "value": 8.6
       },
       {
         "year": 2024,
-        "value": 8.2
+        "value": 8.1
+      },
+      {
+        "year": 2025,
+        "value": 7.8
       }
     ],
     "source": {
-      "name": "Our World in Data (FAO, SOFI 2025)",
+      "name": "Our World in Data (FAO, SOFI 2026)",
       "url": "https://ourworldindata.org/grapher/prevalence-of-undernourishment",
       "license": "CC-BY 4.0 (Our World in Data)",
-      "accessed": "2026-06-30"
+      "accessed": "2026-12-15"
     },
     "page": "https://progresstab.app/facts/world-hunger",
     "interest": "food",
@@ -19338,7 +19374,7 @@
     },
     "change": "from 1 to 193 countries (1900–2025)",
     "direction_better": "higher",
-    "why": "At the start of the 20th century voters were mostly men, and not all of them. By 1920, 19 countries had universal suffrage, and the number grew fastest in the 1950s and 1960s, reaching 111 in 1960. Part of the rise is newly independent states, which is why this counts countries rather than a share. In 2025, 6 countries had no universal suffrage. And the right to vote is not yet a free election: it says who may vote, not whether the votes are counted fairly.",
+    "why": "At the start of the 20th century voters were mostly men, and not all of them. By 1920, 19 countries had universal suffrage, and the number grew fastest in the 1950s and 1960s, reaching 111 in 1960. Part of the rise is newly independent states, which is why this counts countries rather than a share. In 2025, 6 countries had no universal suffrage. And this measure says who may vote, not whether the votes are counted fairly.",
     "chart": [
       {
         "year": 1900,
@@ -20130,7 +20166,7 @@
       }
     ],
     "source": {
-      "name": "Broadberry et al. (2015), Brassley (2000), FAO — via Our World in Data",
+      "name": "Broadberry et al. (2015), Brassley (2000), FAO, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/wheat-yields?country=GBR",
       "license": "CC BY 4.0 — Our World in Data; underlying: Food and Agriculture Organization of the United Nations (2025) and other sources",
       "accessed": "2026-10-29"
@@ -20450,7 +20486,7 @@
     },
     "change": "from 14.2% to 50.2% (1997–2025)",
     "direction_better": "higher",
-    "why": "Mexico shows how much election rules matter. In February 2014 the country amended its constitution: parties must nominate equal numbers of women and men and alternate them on candidate lists. Before that, each sex had to make up 40 to 60% of candidates. According to UN Women, the 2014 reform led to the result of the 2018 election, 48.2% of seats, and since 2021 women have held half the chamber. But this figure counts seats only: it says nothing about who chairs committees or leads party groups.",
+    "why": "In February 2014 Mexico amended its constitution: parties must nominate equal numbers of women and men and alternate them on candidate lists. Before that, each sex had to make up 40 to 60% of candidates. According to UN Women, the 2014 reform led to the result of the 2018 election, 48.2% of seats, and since 2021 women have held half the chamber. But this figure counts seats only: it says nothing about who chairs committees or leads party groups.",
     "chart": [
       {
         "year": 1997,
@@ -20518,7 +20554,7 @@
     },
     "change": "from 0% to 39% (1970–2025)",
     "direction_better": "higher",
-    "why": "Swiss women won the right to vote and stand for election at federal level only on 7 February 1971, and that same year the first women took their seats in parliament: 5.5% of the National Council. The share then grew gradually, election by election, reaching 42% in 2020. After the 2023 election it fell to 38.5%, and in 2025 it was 39%: even half a century on, progress towards equality does not run on its own.",
+    "why": "Swiss women won the right to vote and stand for election at federal level only on 7 February 1971, and that same year the first women took their seats in parliament: 5.5% of the National Council. The share then grew gradually, election by election, reaching 42% in 2020. After the 2023 election it fell to 38.5%, and in 2025 it was 39%.",
     "chart": [
       {
         "year": 1970,
@@ -20765,6 +20801,10 @@
         "value": 23.3
       },
       {
+        "year": 2024,
+        "value": 22.9
+      },
+      {
         "year": 2025,
         "value": 22.4
       }
@@ -20794,7 +20834,7 @@
     },
     "change": "from 24.3% to 56.3% (2019–2024)",
     "direction_better": "higher",
-    "why": "In five years the share of women in South Asia who use the internet more than doubled, from 24.3% to 56.3%, as mobile internet and smartphones got cheaper. But more men are online — 69.1% — and the gap has not narrowed: it widened slightly, from 10.6 to 12.8 percentage points.",
+    "why": "In five years the share of women in South Asia who use the internet more than doubled, from 24.3% to 56.3%, as mobile internet and smartphones got cheaper. But more men are online (69.1%), and the gap has not narrowed: it widened slightly, from 10.6 to 12.8 percentage points.",
     "chart": [
       {
         "year": 2019,
@@ -20974,7 +21014,7 @@
     },
     "change": "−33% since 1980",
     "direction_better": "lower",
-    "why": "Between 1980 and 2023 the average South Korean worker came to work more than 950 fewer hours a year — about 24 forty-hour weeks. Laws did much of it: a five-day, 40-hour week (phased in from 2004 to 2011) and a 52-hour weekly cap including overtime (from 2018), while rising productivity let people earn more in fewer hours. Still, it is longer than in the US (1,789) or Japan (1,654), and far longer than in Germany (1,335).",
+    "why": "Between 1980 and 2023 the average South Korean worker came to work more than 950 fewer hours a year, about 24 forty-hour weeks. Laws did much of it: a five-day, 40-hour week (phased in from 2004 to 2011) and a 52-hour weekly cap including overtime (from 2018), while rising productivity let people earn more in fewer hours. Still, it is longer than in the US (1,789) or Japan (1,654), and far longer than in Germany (1,335).",
     "chart": [
       {
         "year": 1980,
@@ -21034,7 +21074,7 @@
     },
     "change": "−67% since 2010",
     "direction_better": "lower",
-    "why": "Between 2010 and 2023 Poland’s workplace death rate fell threefold, from 3.65 to 1.19 per 100,000 employees. Construction is the telling case: according to Eurostat figures quoted in a report by the industry’s Agreement for Safety in Construction, in 2009 Poland’s building sites recorded 21.49 fatal accidents per 100,000 workers, and within a decade fatal accidents per 100,000 construction workers fell fourfold. The largest construction firms behind the agreement credit uniform safety requirements for everyone, subcontractors included, and a single mandatory safety-training system. But that is the industry’s own assessment, and Poland’s overall rate of workplace accidents rose in 2023, from 4.66 to 4.90 per 1,000 people employed.",
+    "why": "Between 2010 and 2023 Poland’s workplace death rate fell threefold, from 3.65 to 1.19 per 100,000 employees. Construction improved faster: according to Eurostat figures quoted in a report by the industry’s Agreement for Safety in Construction, in 2009 Poland’s building sites recorded 21.49 fatal accidents per 100,000 workers, and within a decade fatal accidents per 100,000 construction workers fell fourfold. The largest construction firms behind the agreement credit uniform safety requirements for everyone, subcontractors included, and a single mandatory safety-training system. But that is the industry’s own assessment, and Poland’s overall rate of workplace accidents rose in 2023, from 4.66 to 4.90 per 1,000 people employed.",
     "chart": [
       {
         "year": 2010,
@@ -21094,7 +21134,7 @@
     },
     "change": "−62% since 2006",
     "direction_better": "lower",
-    "why": "Singapore stands out because it set itself a numeric target and worked towards it. After a series of major industrial accidents, in 2006 the country passed a new Workplace Safety and Health Act, moving from a list of prescriptive rules to making companies answerable for results. The workplace death rate fell from 3.09 per 100,000 in 2006 to 0.99 in 2023, below the “under 1.0” target that Prime Minister Lee Hsien Loong set in 2017 for 2028. But in 2024 the rate rose again to 1.17, and many accidents happen in construction and the marine sector, which employ many foreign workers.",
+    "why": "After a series of major industrial accidents, in 2006 Singapore passed a new Workplace Safety and Health Act, moving from a list of prescriptive rules to making companies answerable for results. The workplace death rate fell from 3.09 per 100,000 in 2006 to 0.99 in 2023, below the “under 1.0” target that Prime Minister Lee Hsien Loong set in 2017 for 2028. But in 2024 the rate rose again to 1.17, and many accidents happen in construction and the marine sector, which employ many foreign workers.",
     "chart": [
       {
         "year": 2006,
@@ -21222,7 +21262,7 @@
     },
     "change": "from 15% to 92.1% (1981–2019)",
     "direction_better": "higher",
-    "why": "In 1981 only about one young Nepali woman in seven could read and write, against 45.1% of young men. Nepal shows how quickly literacy changes when a whole generation of girls goes to school: in 2019, 92.1% of young women and 96.8% of young men were literate, and the gap had almost closed. But among all Nepali women aged 15 and over only 59.4% can read: most older women never went to school.",
+    "why": "In 1981 only about one young Nepali woman in seven could read and write, against 45.1% of young men. Then a whole generation of girls went to school: in 2019, 92.1% of young women and 96.8% of young men were literate, and the gap had almost closed. But among all Nepali women aged 15 and over only 59.4% can read: most older women never went to school.",
     "chart": [
       {
         "year": 1981,
