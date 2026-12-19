@@ -3482,7 +3482,7 @@
       }
     ],
     "source": {
-      "name": "Global Carbon Budget (2025), via Our World in Data",
+      "name": "Global Carbon Budget (2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country?country=GBR",
       "license": "CC BY 4.0 — Our World in Data; underlying: Global Carbon Budget (2026)",
       "accessed": "2026-12-18"
@@ -3558,7 +3558,7 @@
       }
     ],
     "source": {
-      "name": "Global Carbon Budget (2025), via Our World in Data",
+      "name": "Global Carbon Budget (2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: Global Carbon Budget (2026)",
       "accessed": "2026-12-18"
@@ -3622,7 +3622,7 @@
       }
     ],
     "source": {
-      "name": "Global Carbon Budget (2025), via Our World in Data",
+      "name": "Global Carbon Budget (2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/co-emissions-per-capita?country=SWE",
       "license": "CC BY 4.0 — Our World in Data; underlying: Global Carbon Budget (2026); Population based on various sources (2024)",
       "accessed": "2026-12-18"
@@ -3690,7 +3690,7 @@
       }
     ],
     "source": {
-      "name": "Global Carbon Budget (2025), via Our World in Data",
+      "name": "Global Carbon Budget (2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/co-emissions-per-capita?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: Global Carbon Budget (2026); Population based on various sources (2024)",
       "accessed": "2026-12-18"
@@ -7110,7 +7110,7 @@
       }
     ],
     "source": {
-      "name": "FAO (SOFI 2025, FIES scale), via Our World in Data",
+      "name": "FAO (SOFI 2026, FIES scale), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/number-of-people-moderately-or-severely-food-insecure?country=OWID_WRL",
       "license": "CC BY 4.0 — Our World in Data; underlying: Food and Agriculture Organization of the United Nations (2026)",
       "accessed": "2026-12-18"
@@ -7562,7 +7562,7 @@
       }
     ],
     "source": {
-      "name": "Global Carbon Budget (2025), via Our World in Data",
+      "name": "Global Carbon Budget (2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/annual-co2-flaring?country=NGA",
       "license": "CC BY 4.0 — Our World in Data; underlying: Global Carbon Budget (2026)",
       "accessed": "2026-12-18"
@@ -9026,7 +9026,7 @@
       }
     ],
     "source": {
-      "name": "Global Carbon Budget (2025), via Our World in Data",
+      "name": "Global Carbon Budget (2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/share-co2-embedded-in-trade?country=High-income%20countries",
       "license": "CC BY 4.0 — Our World in Data; underlying: Global Carbon Budget (2026)",
       "accessed": "2026-12-18"
@@ -19162,7 +19162,7 @@
       }
     ],
     "source": {
-      "name": "FAO (SOFI 2025), via Our World in Data",
+      "name": "FAO (SOFI 2026), via Our World in Data",
       "url": "https://ourworldindata.org/grapher/number-undernourished?country=Sub-Saharan%20Africa%20(FAO)",
       "license": "CC BY 4.0 — Our World in Data; underlying: Food and Agriculture Organization of the United Nations (2026)",
       "accessed": "2026-12-18"
@@ -20774,7 +20774,7 @@
     },
     "change": "from 14.2% to 22.4% (2005–2025)",
     "direction_better": "higher",
-    "why": "In 2005 about one minister in seven worldwide was a woman. The share rose slowly to 23.3% in 2023, then fell to 22.4% in 2025. Governments are reshuffled after every election and cabinet change, so this figure can slip back even when no law changes.",
+    "why": "In 2005 about one minister in seven worldwide was a woman. The share rose slowly to 23.3% in 2023, then fell to 22.4% in 2025. The World Bank’s 2024 and 2025 figures are the UN Women and IPU counts of 1 January 2025 and 1 January 2026. Governments are reshuffled after every election and cabinet change, so this figure can slip back even when no law changes.",
     "chart": [
       {
         "year": 2005,
