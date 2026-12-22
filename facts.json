@@ -3422,7 +3422,7 @@
   {
     "id": "co2-emissions-uk",
     "slug": "uk-co2-emissions",
-    "question": "Britain’s CO₂ emissions peaked at 660 million tonnes in 1971. What were they in 2024?",
+    "question": "Britain’s CO₂ emissions peaked at 672 million tonnes in 1973. What were they in 2025?",
     "indicator": "CO₂ emissions from fossil fuels and industry (United Kingdom, million tonnes per year, within the country, excluding international flights and shipping)",
     "value": "320 Mt",
     "value_num": 320,
@@ -3570,7 +3570,7 @@
   {
     "id": "co2-per-person-sweden",
     "slug": "sweden-co2-per-person",
-    "question": "In 1990 Sweden emitted 6.7 tonnes of CO₂ per person a year. How much in 2024?",
+    "question": "In 1990 Sweden emitted 6.7 tonnes of CO₂ per person a year. How much in 2025?",
     "indicator": "CO₂ emissions from fossil fuels and industry per person (Sweden, tonnes per year)",
     "value": "3.75 t",
     "value_num": 3.75,
@@ -3634,7 +3634,7 @@
   {
     "id": "co2-per-person-world",
     "slug": "world-co2-per-person",
-    "question": "In 1950 the world emitted 2.4 tonnes of CO₂ per person a year. How much in 2024?",
+    "question": "In 1950 the world emitted 2.4 tonnes of CO₂ per person a year. How much in 2025?",
     "indicator": "CO₂ emissions from fossil fuels and industry per person (world, tonnes per year)",
     "value": "4.74 t",
     "value_num": 4.74,
@@ -5736,8 +5736,8 @@
     "slug": "extreme-poverty",
     "question": "Is extreme poverty falling?",
     "indicator": "Extreme poverty worldwide",
-    "value": "10.4%",
-    "value_num": 10.4,
+    "value": "10.1%",
+    "value_num": 10.1,
     "unit": "percent",
     "as_of": 2024,
     "period": {
@@ -5746,7 +5746,7 @@
     },
     "change": "−76% since 1990",
     "direction_better": "lower",
-    "why": "Growing economies, more paid work and social support lifted hundreds of millions out of poverty. About 847 million people still live on less than $3.00 a day (the World Bank's new poverty line as of 2025, replacing $2.15), and since 2019-2020 the decline has clearly slowed: COVID set it back, and the trend in Sub-Saharan Africa has worsened.",
+    "why": "Growing economies, more paid work and social support lifted hundreds of millions out of poverty. About 824 million people still live on less than $3.00 a day (the World Bank's new poverty line as of 2025, replacing $2.15), and since 2019 the decline has clearly slowed: in 2020, with COVID, the rate went up to 11.4%, and in Sub-Saharan Africa it is still higher than in 2019 (45.0% against 43.9%).",
     "chart": [
       {
         "year": 1990,
@@ -5773,15 +5773,19 @@
         "value": 10.8
       },
       {
+        "year": 2020,
+        "value": 11.4
+      },
+      {
         "year": 2024,
-        "value": 10.4
+        "value": 10.1
       }
     ],
     "source": {
       "name": "World Bank Poverty and Inequality Platform, via Our World in Data",
       "url": "https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty",
       "license": "CC-BY 4.0 (Our World in Data); underlying data: World Bank Poverty and Inequality Platform",
-      "accessed": "2026-07-06"
+      "accessed": "2026-12-21"
     },
     "page": "https://progresstab.app/facts/extreme-poverty",
     "interest": "money",
@@ -7506,7 +7510,7 @@
   {
     "id": "gas-flaring-nigeria",
     "slug": "nigeria-gas-flaring-co2",
-    "question": "In 1996 gas flares at Nigeria’s oil fields produced 61.1 million tonnes of CO₂. How much in 2024?",
+    "question": "In 1996 gas flares at Nigeria’s oil fields produced 61.1 million tonnes of CO₂. How much in 2025?",
     "indicator": "CO₂ emissions from gas flaring (Nigeria, million tonnes per year)",
     "value": "12.4 Mt",
     "value_num": 12.4,
@@ -7702,7 +7706,7 @@
   {
     "id": "gender-inequality-index-south-asia",
     "slug": "south-asia-gender-inequality-index",
-    "question": "UNDP’s Gender Inequality Index is 0 when women and men are fully equal and 1 at the greatest inequality. What was it in South Asia in 2023?",
+    "question": "UNDP’s Gender Inequality Index is 0 when women and men are fully equal and 1 at the greatest inequality. What was it in South Asia in 2025?",
     "indicator": "UNDP Gender Inequality Index (South Asia as defined by UNDP; 0 = equality, 1 = greatest inequality)",
     "value": "0.445",
     "value_num": 0.445,
@@ -8454,7 +8458,7 @@
   {
     "id": "hiv-infections-children-world",
     "slug": "world-child-hiv-infections",
-    "question": "How many children worldwide were newly infected with HIV in 2024?",
+    "question": "How many children worldwide were newly infected with HIV in 2025?",
     "indicator": "New HIV infections among children aged 0–14 (world, per year)",
     "value": "93 thousand",
     "value_num": 93,
@@ -9502,7 +9506,7 @@
     },
     "change": "from <1% in 1995 to 74% in 2025",
     "direction_better": "higher",
-    "why": "Being online opens education, banking and the job market to people far from big cities. Roughly 2.2 billion people (26%) are still offline, concentrated in Africa (~38% on average).",
+    "why": "Being online opens education, banking and the job market to people far from big cities. Roughly 2.2 billion people are still offline. In Africa only 36% are online.",
     "chart": [
       {
         "year": 1995,
@@ -9518,11 +9522,11 @@
       },
       {
         "year": 2010,
-        "value": 29
+        "value": 28
       },
       {
         "year": 2015,
-        "value": 41
+        "value": 40
       },
       {
         "year": 2020,
@@ -9530,7 +9534,7 @@
       },
       {
         "year": 2023,
-        "value": 67
+        "value": 69
       },
       {
         "year": 2024,
@@ -9545,7 +9549,7 @@
       "name": "ITU, Facts and Figures 2025 (via Our World in Data / World Bank)",
       "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use/",
       "license": "CC-BY 4.0 (Our World in Data) / ITU data openly available for non-commercial use with attribution",
-      "accessed": "2026-07-06"
+      "accessed": "2026-12-21"
     },
     "page": "https://progresstab.app/facts/internet-access",
     "interest": "tech",
@@ -10786,7 +10790,7 @@
     },
     "change": "from 57.7% to 96.3% (1989–2024)",
     "direction_better": "higher",
-    "why": "In 1989, 57.7% of the region’s adolescents reached the last grade of lower secondary school; in 2024, 96.3% did. Countries in the region made nine years of schooling compulsory, China as early as 1986 and Indonesia in 1994, and secondary school became the norm for almost everyone. The path was not straight: after peaking at 94.0% in 2011, the rate fell to 87.1% by 2015 and then rose again. But this is the intake ratio to the last grade: it also counts over-age pupils and does not show how many adolescents actually earned a certificate.",
+    "why": "In 1989, 57.7% of the region’s adolescents reached the last grade of lower secondary school; in 2024, 96.3% did. Countries in the region made nine years of schooling compulsory, China as early as 1986 and Indonesia in 1994, and secondary school became the norm for almost everyone. The path was not straight: after peaking at 94.0% in 2011, the rate fell to 87.1% by 2015 and then rose again. But this is the intake ratio to the last grade: it also counts over-age pupils and does not show how many adolescents actually earned a certificate. The source already has a first figure for 2025, 90.3%, but it rests on partial data: China, the region’s largest country, has reported nothing for 2020–2025. We wait for fuller data.",
     "chart": [
       {
         "year": 1989,
@@ -10842,7 +10846,7 @@
   {
     "id": "lower-secondary-completion-latin-america",
     "slug": "latin-america-lower-secondary-completion",
-    "question": "In 2015, 81.3% of adolescents in Latin America reached the last grade of lower secondary school. What about in 2024?",
+    "question": "In 2015, 81.5% of adolescents in Latin America reached the last grade of lower secondary school. What about in 2025?",
     "indicator": "Lower secondary completion rate (Latin America and the Caribbean)",
     "value": "79.7%",
     "value_num": 79.7,
@@ -11426,7 +11430,7 @@
     },
     "change": "−40% since 2000",
     "direction_better": "lower",
-    "why": "Skilled care during birth and emergency help when something goes wrong make the most dangerous complications treatable. The global rate for 2023 is 197 per 100,000 live births, but progress has slowed to roughly 0.5% a year since 2015.",
+    "why": "Skilled care during birth and emergency help when something goes wrong make the most dangerous complications treatable. The global rate fell from 328 deaths per 100,000 live births in 2000 to 211 in 2020, rose to 242 in the pandemic year 2021 and was 197 in 2023. The UN goal for 2030 is under 70, and that is still far off.",
     "chart": [
       {
         "year": 2000,
@@ -11449,6 +11453,14 @@
         "value": 211
       },
       {
+        "year": 2021,
+        "value": 242
+      },
+      {
+        "year": 2022,
+        "value": 203
+      },
+      {
         "year": 2023,
         "value": 197
       }
@@ -11457,7 +11469,7 @@
       "name": "WHO Global Health Observatory / UN MMEIG",
       "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/maternal-mortality-ratio-(per-100-000-live-births)",
       "license": "CC BY-NC-SA 3.0 IGO (WHO/UN MMEIG, via WHO Global Health Observatory)",
-      "accessed": "2026-07-06"
+      "accessed": "2026-12-21"
     },
     "page": "https://progresstab.app/facts/maternal-mortality",
     "interest": "health",
@@ -12546,7 +12558,7 @@
     },
     "change": "−53% since 1990",
     "direction_better": "lower",
-    "why": "Skilled birth attendance, basic antiseptics, and newborn care made the first weeks of life far safer: the global rate fell from 37 to 17 per 1,000 live births between 1990 and 2024. Progress here has been slower than for older children: newborns now account for 47% of all under-5 deaths, and 2.3 million still die in their first month every year.",
+    "why": "Skilled birth attendance, basic antiseptics, and newborn care made the first weeks of life far safer: the global rate fell from 36.6 to 17.2 per 1,000 live births between 1990 and 2024. Progress here has been slower than for older children: newborns now account for 47% of all under-5 deaths, and 2.3 million still die in their first month every year.",
     "chart": [
       {
         "year": 1990,
@@ -14542,7 +14554,7 @@
   {
     "id": "primary-teachers-world",
     "slug": "world-primary-school-teachers",
-    "question": "In 1970 the world had 15.8 million primary-school teachers. How many were there in 2024?",
+    "question": "In 1970 the world had 14.4 million primary-school teachers. How many were there in 2025?",
     "indicator": "Primary-school teachers (world)",
     "value": "33.9 million",
     "value_num": 33.9,
@@ -14786,7 +14798,7 @@
     },
     "change": "from 41 to 118 billion (1970–2022)",
     "direction_better": "higher",
-    "why": "In 1981 France opened its first high-speed TGV line, between Paris and Lyon, and trains began to compete with planes and cars. Rail travel more than doubled: from 41 billion passenger-kilometres in 1970 to a record 118 billion in 2022, despite a slump to 65 billion in the pandemic year 2020. But the French still travel more than seven times as far by road: 868 billion passenger-kilometres.",
+    "why": "In 1981 France opened its first high-speed TGV line, between Paris and Lyon, and trains began to compete with planes and cars. Rail travel almost tripled: from 41 billion passenger-kilometres in 1970 to a record 118 billion in 2022, despite a slump to 65 billion in the pandemic year 2020. But the French still travel more than seven times as far by road: 868 billion passenger-kilometres.",
     "chart": [
       {
         "year": 1970,
@@ -20290,7 +20302,7 @@
   {
     "id": "women-business-law-index-morocco",
     "slug": "morocco-women-business-and-the-law-index",
-    "question": "In 2003 Morocco scored 44.4 out of 100 on the World Bank’s Women, Business and the Law index. What was its score in 2023?",
+    "question": "In 2003 Morocco scored 44.4 out of 100 on the World Bank’s Women, Business and the Law index. What was its score in 2025?",
     "indicator": "Women, Business and the Law index: equality of women’s and men’s economic rights in law (Morocco; 100 = full equality)",
     "value": "75.6 points",
     "value_num": 75.6,
@@ -20362,7 +20374,7 @@
   {
     "id": "women-business-law-index-world",
     "slug": "world-women-business-and-the-law-index",
-    "question": "The World Bank’s Women, Business and the Law index is 100 when the law gives women the same economic rights as men. What was the average score of the world’s countries in 2023?",
+    "question": "The World Bank’s Women, Business and the Law index is 100 when the law gives women the same economic rights as men. What was the average score of the world’s countries in 2025?",
     "indicator": "Women, Business and the Law index: equality of women’s and men’s economic rights in law (average of the world’s countries; 100 = full equality)",
     "value": "78.3 points",
     "value_num": 78.3,
